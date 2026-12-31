@@ -30,6 +30,7 @@ A script writes to `out/` and never changes `results/`. `tables.py` and `figure1
 |---|---|---|
 | `main_analysis.py` | Tables 2, B1, C1–C4, C6–C10; Figure 1 (`figure1.py`) | 1 min |
 | `further_checks.py` | Tables C5, C11–C15; clustering by player and team | 1 min |
+| `fifth_foul.py` | Table C16 | 1 min |
 | `five_foul.py` | Tables 3, A3, F2, F3 | 1 min |
 | `fixed_time.py` | Table D1; numbers of landmarks | 1 min |
 | `all_opportunities.py` | Tables D2–D5 | 10 min, 4 GB |
@@ -47,7 +48,7 @@ A script writes to `out/` and never changes `results/`. `tables.py` and `figure1
 
 Times are for one core of a small machine. The three simulation scripts keep one line per replicate in a `.jsonl` file. The supplied files hold every replicate, `summary` recomputes the results from them, and `run` adds or repeats replicates. The opening lines of each script give its arguments.
 
-The analyses were run from a fresh copy of this repository with the packages in `requirements.txt`, and every result was identical to the supplied file. The simulations behind Tables E1 and E2 were repeated in full. For Tables E3, E5 and E6 and the rest of Supplement E.2, which take longest, a sample of the replicates was repeated.
+The analyses were run from a fresh copy of this repository with the packages in `requirements.txt`, and every result was identical to the supplied file. The simulations behind Tables E1 and E2 were repeated in full. For Tables E3, E5 and E6 and the rest of Supplement E.2, which take longest, a sample of the replicates was repeated. `fifth_foul.py` was added in version 1.1.0. It was run once, and its estimates agree with a second calculation written separately.
 
 `sequences.py`, `estimate.py`, `grouped_time_model.py`, `pair_model.py` and `paths.py` are used by the others. `sequences.py` finds the landmarks and follows them, and `estimate.py` standardises the hazards and forms the summaries and intervals: a reader who wants the method in code should start there.
 

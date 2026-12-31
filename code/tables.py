@@ -327,6 +327,28 @@ def comparisons(entries):
     return "period, comparison, season, landmarks T / C, difference at first, pooled difference, G4 (points)", rows
 
 
+def table_C16():
+    rows = []
+    for k, label in (("main", "2 or 3"), ("Q4_only", "2 or 3, Q4 only"), ("fourth_fouls", "4"), ("first_fouls", "1")):
+        for s in NBA_SEASONS:
+            x = load("fifth_foul.json")[s][k]
+            e = x["estimate"]
+            rows.append(
+                [
+                    label,
+                    s,
+                    two(*x["sequences"].values()),
+                    *(item(x, q, 1, 100) for q in ("first", "pooled", "G4")),
+                    " to ".join(f(e[f"censoring_range.{q}"], 1, 100) for q in ("lower", "upper")),
+                    "flagged" if x["flagged"] else "",
+                ]
+            )
+    return (
+        "comparison foul, season, landmarks T / C, difference at first, pooled difference, G4, range of G4 (points), flag",
+        rows,
+    )
+
+
 # ---------------------------------------------------------------- D
 def table_D1():
     rows = []
@@ -685,6 +707,7 @@ TABLES = {
     "C15": lambda: comparisons(
         [(("", k), lambda x, k=k: x["first_half"][k]) for k in ("second foul, Q1", "third foul, Q2")]
     ),
+    "C16": table_C16,
     "D1": table_D1,
     "D2": table_D2,
     "D3": table_D3,

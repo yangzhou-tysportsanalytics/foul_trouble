@@ -10,7 +10,7 @@ python=${PYTHON:-python3}
 
 $python main_analysis.py
 if [ "$1" != quick ]; then
-    for script in further_checks five_foul fixed_time selection repeated_sequences descriptives conditional_logit team_slopes all_opportunities transfer; do
+    for script in further_checks fifth_foul five_foul fixed_time selection repeated_sequences descriptives conditional_logit team_slopes all_opportunities transfer; do
         echo "== $script"
         $python $script.py
     done

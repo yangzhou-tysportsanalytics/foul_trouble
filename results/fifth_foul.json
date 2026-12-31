@@ -1,0 +1,1724 @@
+{
+ "2022-23": {
+  "main": {
+   "sequences": {
+    "threshold": 1338,
+    "comparison": 7248
+   },
+   "at_risk": {
+    "threshold": [
+     1338.0,
+     915.0,
+     677.0,
+     500.0
+    ],
+    "comparison": [
+     7248.0,
+     5792.0,
+     4585.0,
+     3521.0
+    ]
+   },
+   "endings": {
+    "threshold": {
+     "further foul": 0,
+     "sixth foul": 113,
+     "period end or ejection": 280
+    },
+    "comparison": {
+     "further foul": 1177,
+     "sixth foul": 0,
+     "period end or ejection": 969
+    }
+   },
+   "estimate": {
+    "hazard.threshold": [
+     0.20104633781763825,
+     0.11251814831554541,
+     0.09654113521398044,
+     0.06540805761662627
+    ],
+    "hazard.comparison": [
+     0.06740924173454343,
+     0.07034045303114744,
+     0.07602656016521592,
+     0.07290191556326209
+    ],
+    "first": 0.13363709608309482,
+    "pooled": 0.05598652441148133,
+    "G4": -0.07765057167161349,
+    "pooled_to_first": 0.4189444851201287,
+    "censoring_range.lower": -0.19959940899211703,
+    "censoring_range.upper": 0.03521057179969453,
+    "censoring_range.observed_opportunities": 0.06441328814977151
+   },
+   "interval": {
+    "hazard.threshold": [
+     [
+      0.17961782723380948,
+      0.2234697688388672
+     ],
+     [
+      0.09226773525821114,
+      0.13392416952891434
+     ],
+     [
+      0.07638726995558046,
+      0.12025229977151529
+     ],
+     [
+      0.040241582408481635,
+      0.09795284946354459
+     ]
+    ],
+    "hazard.comparison": [
+     [
+      0.059886065723360124,
+      0.0748416191345281
+     ],
+     [
+      0.06306631338052157,
+      0.07863539265251218
+     ],
+     [
+      0.06671237421129035,
+      0.0867514183705321
+     ],
+     [
+      0.0627233713434032,
+      0.08341767606727864
+     ]
+    ],
+    "first": [
+     0.11086904883469142,
+     0.15744255908231533
+    ],
+    "pooled": [
+     0.042749261399286614,
+     0.06962116919206712
+    ],
+    "G4": [
+     -0.09638514837100796,
+     -0.0595027857800424
+    ],
+    "pooled_to_first": [
+     0.3427160150786048,
+     0.5022405662751973
+    ],
+    "censoring_range.lower": [
+     -0.21781822213445148,
+     -0.1822162524014011
+    ],
+    "censoring_range.upper": [
+     0.016066217839979188,
+     0.05406392292583914
+    ],
+    "censoring_range.observed_opportunities": [
+     0.05178880618193651,
+     0.07750665705838194
+    ]
+   },
+   "undefined": {
+    "hazard.threshold": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "hazard.comparison": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "first": 0,
+    "pooled": 0,
+    "G4": 0,
+    "pooled_to_first": 0,
+    "censoring_range.lower": 0,
+    "censoring_range.upper": 0,
+    "censoring_range.observed_opportunities": 0
+   },
+   "level_of_merging": 0,
+   "empty_cell_weight": 0.02092675635276532,
+   "flagged": false
+  },
+  "Q4_only": {
+   "sequences": {
+    "threshold": 1243,
+    "comparison": 7065
+   },
+   "at_risk": {
+    "threshold": [
+     1243.0,
+     833.0,
+     608.0,
+     454.0
+    ],
+    "comparison": [
+     7065.0,
+     5664.0,
+     4488.0,
+     3450.0
+    ]
+   },
+   "endings": {
+    "threshold": {
+     "further foul": 0,
+     "sixth foul": 109,
+     "period end or ejection": 246
+    },
+    "comparison": {
+     "further foul": 1142,
+     "sixth foul": 0,
+     "period end or ejection": 915
+    }
+   },
+   "estimate": {
+    "hazard.threshold": [
+     0.21480289621882542,
+     0.12136082466060982,
+     0.09435145062897632,
+     0.06934572873768874
+    ],
+    "hazard.comparison": [
+     0.06815950581618657,
+     0.071992190022512,
+     0.07702396883366336,
+     0.07639100443452984
+    ],
+    "first": 0.14664339040263885,
+    "pooled": 0.06189599737315479,
+    "G4": -0.08474739302948406,
+    "pooled_to_first": 0.4220851495809454,
+    "censoring_range.lower": -0.2048057173462396,
+    "censoring_range.upper": 0.027770411549031815,
+    "censoring_range.observed_opportunities": 0.07188152486583627
+   },
+   "interval": {
+    "hazard.threshold": [
+     [
+      0.19192775077330973,
+      0.23833188140417058
+     ],
+     [
+      0.09988102176783256,
+      0.14419578330872593
+     ],
+     [
+      0.07373893014858807,
+      0.11982542970420515
+     ],
+     [
+      0.04187624038211037,
+      0.10570021892936371
+     ]
+    ],
+    "hazard.comparison": [
+     [
+      0.0599651831859183,
+      0.07560574480057154
+     ],
+     [
+      0.06450049165421684,
+      0.08085591682709765
+     ],
+     [
+      0.06751338735995875,
+      0.08799995856351046
+     ],
+     [
+      0.06596900435441899,
+      0.08747808708546977
+     ]
+    ],
+    "first": [
+     0.12295418013976303,
+     0.17116882974277348
+    ],
+    "pooled": [
+     0.04760778536926674,
+     0.07656584230861292
+    ],
+    "G4": [
+     -0.10373846959935089,
+     -0.06515974251606517
+    ],
+    "pooled_to_first": [
+     0.34968228903067494,
+     0.5040254304233222
+    ],
+    "censoring_range.lower": [
+     -0.223788893391149,
+     -0.18674125024492141
+    ],
+    "censoring_range.upper": [
+     0.007022203711748951,
+     0.047754298297956216
+    ],
+    "censoring_range.observed_opportunities": [
+     0.057908310913608194,
+     0.08619405663914304
+    ]
+   },
+   "undefined": {
+    "hazard.threshold": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "hazard.comparison": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "first": 0,
+    "pooled": 0,
+    "G4": 0,
+    "pooled_to_first": 0,
+    "censoring_range.lower": 0,
+    "censoring_range.upper": 0,
+    "censoring_range.observed_opportunities": 0
+   },
+   "level_of_merging": 0,
+   "empty_cell_weight": 0.02252614641995173,
+   "flagged": false
+  },
+  "fourth_fouls": {
+   "sequences": {
+    "threshold": 1338,
+    "comparison": 2613
+   },
+   "at_risk": {
+    "threshold": [
+     1338.0,
+     915.0,
+     677.0,
+     500.0
+    ],
+    "comparison": [
+     2613.0,
+     2069.0,
+     1590.0,
+     1258.0
+    ]
+   },
+   "endings": {
+    "threshold": {
+     "further foul": 0,
+     "sixth foul": 113,
+     "period end or ejection": 280
+    },
+    "comparison": {
+     "further foul": 379,
+     "sixth foul": 0,
+     "period end or ejection": 411
+    }
+   },
+   "estimate": {
+    "hazard.threshold": [
+     0.20104633781763825,
+     0.11251814831554541,
+     0.09654113521398044,
+     0.06540805761662627
+    ],
+    "hazard.comparison": [
+     0.0764602710685186,
+     0.08437300762642375,
+     0.06568132780316582,
+     0.05977165449502786
+    ],
+    "first": 0.12458606674911965,
+    "pooled": 0.05520390837915472,
+    "G4": -0.06938215836996493,
+    "pooled_to_first": 0.4430985728951492,
+    "censoring_range.lower": -0.1893705566842715,
+    "censoring_range.upper": 0.04097162266258739,
+    "censoring_range.observed_opportunities": 0.06086885611693524
+   },
+   "interval": {
+    "hazard.threshold": [
+     [
+      0.17961542009599724,
+      0.22347488339935503
+     ],
+     [
+      0.0922621003526857,
+      0.13392420126424373
+     ],
+     [
+      0.07638568113818775,
+      0.12025367230384242
+     ],
+     [
+      0.0402378812588331,
+      0.09796061779900189
+     ]
+    ],
+    "hazard.comparison": [
+     [
+      0.06570136020710973,
+      0.08657861760385628
+     ],
+     [
+      0.07139906604764315,
+      0.09622945343381013
+     ],
+     [
+      0.05315814463569926,
+      0.0782780659573918
+     ],
+     [
+      0.04754862485460987,
+      0.0743743575575137
+     ]
+    ],
+    "first": [
+     0.10249212580356802,
+     0.14936809963324252
+    ],
+    "pooled": [
+     0.04342032186237402,
+     0.06957330649274845
+    ],
+    "G4": [
+     -0.08905979565374418,
+     -0.049542881937306035
+    ],
+    "pooled_to_first": [
+     0.3623970171901824,
+     0.5498353569401138
+    ],
+    "censoring_range.lower": [
+     -0.2082421480865683,
+     -0.17093920676293284
+    ],
+    "censoring_range.upper": [
+     0.021456120276487366,
+     0.06022497807888169
+    ],
+    "censoring_range.observed_opportunities": [
+     0.04890966589179565,
+     0.07556720792474286
+    ]
+   },
+   "undefined": {
+    "hazard.threshold": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "hazard.comparison": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "first": 1,
+    "pooled": 1,
+    "G4": 1,
+    "pooled_to_first": 1,
+    "censoring_range.lower": 1,
+    "censoring_range.upper": 1,
+    "censoring_range.observed_opportunities": 1
+   },
+   "level_of_merging": 0,
+   "empty_cell_weight": 0.033632286995515695,
+   "flagged": false
+  },
+  "first_fouls": {
+   "sequences": {
+    "threshold": 1338,
+    "comparison": 2482
+   },
+   "at_risk": {
+    "threshold": [
+     1338.0,
+     915.0,
+     677.0,
+     500.0
+    ],
+    "comparison": [
+     2482.0,
+     1965.0,
+     1490.0,
+     1127.0
+    ]
+   },
+   "endings": {
+    "threshold": {
+     "further foul": 0,
+     "sixth foul": 113,
+     "period end or ejection": 280
+    },
+    "comparison": {
+     "further foul": 372,
+     "sixth foul": 0,
+     "period end or ejection": 449
+    }
+   },
+   "estimate": {
+    "hazard.threshold": [
+     0.20104633781763825,
+     0.11251814831554541,
+     0.09654113521398044,
+     0.06540805761662627
+    ],
+    "hazard.comparison": [
+     0.05952962943734086,
+     0.08745800510975854,
+     0.08260063339313961,
+     0.07907246867385087
+    ],
+    "first": 0.1415167083802974,
+    "pooled": 0.05078561451731439,
+    "G4": -0.090731093862983,
+    "pooled_to_first": 0.3588665614016288,
+    "censoring_range.lower": -0.20998973723624653,
+    "censoring_range.upper": 0.02494672280130264,
+    "censoring_range.observed_opportunities": 0.06107425173460218
+   },
+   "interval": {
+    "hazard.threshold": [
+     [
+      0.17946854648912153,
+      0.2236903030932475
+     ],
+     [
+      0.0922851958081611,
+      0.13392458208819646
+     ],
+     [
+      0.07626220029183646,
+      0.12031373298049418
+     ],
+     [
+      0.04031349979575588,
+      0.09805383782448972
+     ]
+    ],
+    "hazard.comparison": [
+     [
+      0.04657481646314704,
+      0.07343468202432707
+     ],
+     [
+      0.06572679985725793,
+      0.11363860536170015
+     ],
+     [
+      0.05902273929879798,
+      0.10899165253583053
+     ],
+     [
+      0.05230789774013711,
+      0.11057780605305337
+     ]
+    ],
+    "first": [
+     0.11596064467944583,
+     0.16774870792150673
+    ],
+    "pooled": [
+     0.03487897217550606,
+     0.06833446284298196
+    ],
+    "G4": [
+     -0.11342649719639356,
+     -0.0683737274505024
+    ],
+    "pooled_to_first": [
+     0.25949806746599535,
+     0.4676718023197884
+    ],
+    "censoring_range.lower": [
+     -0.229904485921977,
+     -0.18891942542627527
+    ],
+    "censoring_range.upper": [
+     0.0025844696422837876,
+     0.04657379128890926
+    ],
+    "censoring_range.observed_opportunities": [
+     0.04653433777754341,
+     0.07663602775266944
+    ]
+   },
+   "undefined": {
+    "hazard.threshold": [
+     53,
+     53,
+     53,
+     53
+    ],
+    "hazard.comparison": [
+     53,
+     53,
+     53,
+     53
+    ],
+    "first": 53,
+    "pooled": 53,
+    "G4": 53,
+    "pooled_to_first": 53,
+    "censoring_range.lower": 53,
+    "censoring_range.upper": 53,
+    "censoring_range.observed_opportunities": 53
+   },
+   "level_of_merging": 0,
+   "empty_cell_weight": 0.02092675635276532,
+   "flagged": true
+  }
+ },
+ "2023-24": {
+  "main": {
+   "sequences": {
+    "threshold": 1117,
+    "comparison": 6779
+   },
+   "at_risk": {
+    "threshold": [
+     1117.0,
+     774.0,
+     571.0,
+     420.0
+    ],
+    "comparison": [
+     6779.0,
+     5452.0,
+     4209.0,
+     3270.0
+    ]
+   },
+   "endings": {
+    "threshold": {
+     "further foul": 0,
+     "sixth foul": 111,
+     "period end or ejection": 208
+    },
+    "comparison": {
+     "further foul": 1004,
+     "sixth foul": 0,
+     "period end or ejection": 953
+    }
+   },
+   "estimate": {
+    "hazard.threshold": [
+     0.19785138764547894,
+     0.1146566421949089,
+     0.11781571536241253,
+     0.0972684292014242
+    ],
+    "hazard.comparison": [
+     0.0687272973790205,
+     0.08714828019921783,
+     0.07417314799004349,
+     0.0756286131850119
+    ],
+    "first": 0.12912409026645844,
+    "pooled": 0.06205150027540876,
+    "G4": -0.06707258999104967,
+    "pooled_to_first": 0.4805571148447998,
+    "censoring_range.lower": -0.18697748854844204,
+    "censoring_range.upper": 0.0401742328437254,
+    "censoring_range.observed_opportunities": 0.06823873545143624
+   },
+   "interval": {
+    "hazard.threshold": [
+     [
+      0.1732266332243718,
+      0.22285456232806336
+     ],
+     [
+      0.09317829258833529,
+      0.1378924104404086
+     ],
+     [
+      0.08978275447770492,
+      0.14685016482419885
+     ],
+     [
+      0.06606859799487111,
+      0.13055582080570388
+     ]
+    ],
+    "hazard.comparison": [
+     [
+      0.06124902741506927,
+      0.07634346283183706
+     ],
+     [
+      0.07715738530527033,
+      0.09696782709961854
+     ],
+     [
+      0.06478924541146824,
+      0.08504540434871495
+     ],
+     [
+      0.06327584763009636,
+      0.09100541865792457
+     ]
+    ],
+    "first": [
+     0.10370206272687314,
+     0.15498488516255352
+    ],
+    "pooled": [
+     0.04774305986730577,
+     0.07663627317083427
+    ],
+    "G4": [
+     -0.08885125786755864,
+     -0.04693712810469576
+    ],
+    "pooled_to_first": [
+     0.37899178472404615,
+     0.5870720574687485
+    ],
+    "censoring_range.lower": [
+     -0.20684697359505955,
+     -0.16801358506515496
+    ],
+    "censoring_range.upper": [
+     0.018253681279244555,
+     0.06318280919279208
+    ],
+    "censoring_range.observed_opportunities": [
+     0.05378079421182372,
+     0.0822294370609272
+    ]
+   },
+   "undefined": {
+    "hazard.threshold": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "hazard.comparison": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "first": 0,
+    "pooled": 0,
+    "G4": 0,
+    "pooled_to_first": 0,
+    "censoring_range.lower": 0,
+    "censoring_range.upper": 0,
+    "censoring_range.observed_opportunities": 0
+   },
+   "level_of_merging": 0,
+   "empty_cell_weight": 0.006266786034019696,
+   "flagged": false
+  },
+  "Q4_only": {
+   "sequences": {
+    "threshold": 1055,
+    "comparison": 6643
+   },
+   "at_risk": {
+    "threshold": [
+     1055.0,
+     726.0,
+     540.0,
+     402.0
+    ],
+    "comparison": [
+     6643.0,
+     5351.0,
+     4131.0,
+     3213.0
+    ]
+   },
+   "endings": {
+    "threshold": {
+     "further foul": 0,
+     "sixth foul": 100,
+     "period end or ejection": 186
+    },
+    "comparison": {
+     "further foul": 988,
+     "sixth foul": 0,
+     "period end or ejection": 901
+    }
+   },
+   "estimate": {
+    "hazard.threshold": [
+     0.20663507109004742,
+     0.11716223498652534,
+     0.11723539685194617,
+     0.10382811151639004
+    ],
+    "hazard.comparison": [
+     0.06978495074791224,
+     0.09053866337166283,
+     0.07541024747203151,
+     0.0789722622373944
+    ],
+    "first": 0.13685012034213517,
+    "pooled": 0.06471255266260408,
+    "G4": -0.0721375676795311,
+    "pooled_to_first": 0.47287172638809544,
+    "censoring_range.lower": -0.18878114715332076,
+    "censoring_range.upper": 0.030442013637558996,
+    "censoring_range.observed_opportunities": 0.07064491312624033
+   },
+   "interval": {
+    "hazard.threshold": [
+     [
+      0.1800947867298578,
+      0.2327665029371743
+     ],
+     [
+      0.09507880465674674,
+      0.1426053199193593
+     ],
+     [
+      0.08921224066486266,
+      0.14668315610018062
+     ],
+     [
+      0.07064820582822687,
+      0.13953303722148297
+     ]
+    ],
+    "hazard.comparison": [
+     [
+      0.062206484082280564,
+      0.07744992503731495
+     ],
+     [
+      0.0802642911432207,
+      0.10084595324291028
+     ],
+     [
+      0.0659447430100708,
+      0.08587844011105909
+     ],
+     [
+      0.06655578154026613,
+      0.0939933741265744
+     ]
+    ],
+    "first": [
+     0.1107595730381144,
+     0.16348141433818375
+    ],
+    "pooled": [
+     0.04967932640921894,
+     0.0803636656048483
+    ],
+    "G4": [
+     -0.09535807321981052,
+     -0.05118963749716147
+    ],
+    "pooled_to_first": [
+     0.376840599876636,
+     0.5713155589311665
+    ],
+    "censoring_range.lower": [
+     -0.20874977153306798,
+     -0.16916911747089372
+    ],
+    "censoring_range.upper": [
+     0.007827387166825971,
+     0.05315374315736289
+    ],
+    "censoring_range.observed_opportunities": [
+     0.05486202271161494,
+     0.08560036912367171
+    ]
+   },
+   "undefined": {
+    "hazard.threshold": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "hazard.comparison": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "first": 0,
+    "pooled": 0,
+    "G4": 0,
+    "pooled_to_first": 0,
+    "censoring_range.lower": 0,
+    "censoring_range.upper": 0,
+    "censoring_range.observed_opportunities": 0
+   },
+   "level_of_merging": 0,
+   "empty_cell_weight": 0.013270142180094787,
+   "flagged": false
+  },
+  "fourth_fouls": {
+   "sequences": {
+    "threshold": 1117,
+    "comparison": 2263
+   },
+   "at_risk": {
+    "threshold": [
+     1117.0,
+     774.0,
+     571.0,
+     420.0
+    ],
+    "comparison": [
+     2263.0,
+     1782.0,
+     1387.0,
+     1087.0
+    ]
+   },
+   "endings": {
+    "threshold": {
+     "further foul": 0,
+     "sixth foul": 111,
+     "period end or ejection": 208
+    },
+    "comparison": {
+     "further foul": 336,
+     "sixth foul": 0,
+     "period end or ejection": 340
+    }
+   },
+   "estimate": {
+    "hazard.threshold": [
+     0.19785138764547894,
+     0.1146566421949089,
+     0.11781571536241253,
+     0.0972684292014242
+    ],
+    "hazard.comparison": [
+     0.0783795255582086,
+     0.08300596856926235,
+     0.0745864504944771,
+     0.10058188139250734
+    ],
+    "first": 0.11947186208727034,
+    "pooled": 0.05483508967434354,
+    "G4": -0.0646367724129268,
+    "pooled_to_first": 0.45897911622310095,
+    "censoring_range.lower": -0.17791697179008914,
+    "censoring_range.upper": 0.04627175739871908,
+    "censoring_range.observed_opportunities": 0.06430002625775655
+   },
+   "interval": {
+    "hazard.threshold": [
+     [
+      0.1732266332243718,
+      0.22285456232806336
+     ],
+     [
+      0.09317829258833529,
+      0.1378924104404086
+     ],
+     [
+      0.08978275447770492,
+      0.14685016482419885
+     ],
+     [
+      0.06606859799487111,
+      0.13055582080570388
+     ]
+    ],
+    "hazard.comparison": [
+     [
+      0.06741363575664058,
+      0.09030222134335898
+     ],
+     [
+      0.06896611385957424,
+      0.09648169284857017
+     ],
+     [
+      0.060468672374309224,
+      0.09020190817599937
+     ],
+     [
+      0.07430459602867735,
+      0.12371641262366516
+     ]
+    ],
+    "first": [
+     0.09386981862619145,
+     0.14487849362699529
+    ],
+    "pooled": [
+     0.04089195040682093,
+     0.07078516909298124
+    ],
+    "G4": [
+     -0.08685805359766202,
+     -0.042977039570187996
+    ],
+    "pooled_to_first": [
+     0.3521326890520394,
+     0.5917804337246734
+    ],
+    "censoring_range.lower": [
+     -0.1991684009799831,
+     -0.158138978629181
+    ],
+    "censoring_range.upper": [
+     0.023554280090151432,
+     0.0710884649127536
+    ],
+    "censoring_range.observed_opportunities": [
+     0.049901630502258265,
+     0.0790223106646447
+    ]
+   },
+   "undefined": {
+    "hazard.threshold": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "hazard.comparison": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "first": 0,
+    "pooled": 0,
+    "G4": 0,
+    "pooled_to_first": 0,
+    "censoring_range.lower": 0,
+    "censoring_range.upper": 0,
+    "censoring_range.observed_opportunities": 0
+   },
+   "level_of_merging": 0,
+   "empty_cell_weight": 0.007162041181736795,
+   "flagged": false
+  },
+  "first_fouls": {
+   "sequences": {
+    "threshold": 1117,
+    "comparison": 2749
+   },
+   "at_risk": {
+    "threshold": [
+     1117.0,
+     774.0,
+     571.0,
+     420.0
+    ],
+    "comparison": [
+     2749.0,
+     2133.0,
+     1605.0,
+     1227.0
+    ]
+   },
+   "endings": {
+    "threshold": {
+     "further foul": 0,
+     "sixth foul": 111,
+     "period end or ejection": 208
+    },
+    "comparison": {
+     "further foul": 429,
+     "sixth foul": 0,
+     "period end or ejection": 538
+    }
+   },
+   "estimate": {
+    "hazard.threshold": [
+     0.19785138764547894,
+     0.1146566421949089,
+     0.11781571536241253,
+     0.0972684292014242
+    ],
+    "hazard.comparison": [
+     0.08254357421994096,
+     0.07285418874933491,
+     0.057110278015475635,
+     0.05221353951972019
+    ],
+    "first": 0.11530781342553797,
+    "pooled": 0.07122565347556246,
+    "G4": -0.04408215994997551,
+    "pooled_to_first": 0.6177001484947737,
+    "censoring_range.lower": -0.17086337887966857,
+    "censoring_range.upper": 0.05764337474441239,
+    "censoring_range.observed_opportunities": 0.07246861558502159
+   },
+   "interval": {
+    "hazard.threshold": [
+     [
+      0.1732257766082112,
+      0.22285862251831226
+     ],
+     [
+      0.09317083441108068,
+      0.1378005924144974
+     ],
+     [
+      0.08953926618049043,
+      0.14686377633162723
+     ],
+     [
+      0.0660669927264063,
+      0.13055705565604867
+     ]
+    ],
+    "hazard.comparison": [
+     [
+      0.06713071605402919,
+      0.09985957756178124
+     ],
+     [
+      0.05773638838562552,
+      0.09139475279734581
+     ],
+     [
+      0.041008391804090785,
+      0.0777159456323072
+     ],
+     [
+      0.03874090332675992,
+      0.06630475617276423
+     ]
+    ],
+    "first": [
+     0.08652274632815404,
+     0.1430449104844218
+    ],
+    "pooled": [
+     0.055910631227990934,
+     0.08712305593482901
+    ],
+    "G4": [
+     -0.06775325336786994,
+     -0.02071885352826368
+    ],
+    "pooled_to_first": [
+     0.4953805507589784,
+     0.7708440982492665
+    ],
+    "censoring_range.lower": [
+     -0.19345726362713297,
+     -0.14736579313108047
+    ],
+    "censoring_range.upper": [
+     0.03253245753794624,
+     0.08226017494201578
+    ],
+    "censoring_range.observed_opportunities": [
+     0.05634048182656937,
+     0.08858788498645334
+    ]
+   },
+   "undefined": {
+    "hazard.threshold": [
+     41,
+     41,
+     41,
+     41
+    ],
+    "hazard.comparison": [
+     41,
+     41,
+     41,
+     41
+    ],
+    "first": 41,
+    "pooled": 41,
+    "G4": 41,
+    "pooled_to_first": 41,
+    "censoring_range.lower": 41,
+    "censoring_range.upper": 41,
+    "censoring_range.observed_opportunities": 41
+   },
+   "level_of_merging": 0,
+   "empty_cell_weight": 0.025067144136078783,
+   "flagged": false
+  }
+ },
+ "2024-25": {
+  "main": {
+   "sequences": {
+    "threshold": 1025,
+    "comparison": 6803
+   },
+   "at_risk": {
+    "threshold": [
+     1025.0,
+     687.0,
+     498.0,
+     375.0
+    ],
+    "comparison": [
+     6803.0,
+     5409.0,
+     4201.0,
+     3229.0
+    ]
+   },
+   "endings": {
+    "threshold": {
+     "further foul": 0,
+     "sixth foul": 85,
+     "period end or ejection": 202
+    },
+    "comparison": {
+     "further foul": 967,
+     "sixth foul": 0,
+     "period end or ejection": 956
+    }
+   },
+   "estimate": {
+    "hazard.threshold": [
+     0.21560975609756095,
+     0.12978332305854434,
+     0.09118966083493574,
+     0.08014248900843146
+    ],
+    "hazard.comparison": [
+     0.08328653285377341,
+     0.08271072115956246,
+     0.09321824380020782,
+     0.09145381251789564
+    ],
+    "first": 0.13232322324378754,
+    "pooled": 0.0517974055729289,
+    "G4": -0.08052581767085863,
+    "pooled_to_first": 0.3914460689753546,
+    "censoring_range.lower": -0.18925882687809228,
+    "censoring_range.upper": 0.03401608139828294,
+    "censoring_range.observed_opportunities": 0.06445373323483292
+   },
+   "interval": {
+    "hazard.threshold": [
+     [
+      0.1910460497734748,
+      0.2399307198190473
+     ],
+     [
+      0.10555768824296263,
+      0.15422089534217268
+     ],
+     [
+      0.06445465238574881,
+      0.1169930323813261
+     ],
+     [
+      0.053231026934076005,
+      0.11124135785154106
+     ]
+    ],
+    "hazard.comparison": [
+     [
+      0.07539857138978791,
+      0.09144965326116357
+     ],
+     [
+      0.07449591391837304,
+      0.09060740584882103
+     ],
+     [
+      0.08276624925910947,
+      0.10428018679200836
+     ],
+     [
+      0.07968998480242435,
+      0.10278779379890958
+     ]
+    ],
+    "first": [
+     0.1067499040518542,
+     0.15836014799337444
+    ],
+    "pooled": [
+     0.03732207018387321,
+     0.06539872588067731
+    ],
+    "G4": [
+     -0.10043416284464915,
+     -0.060279740249897254
+    ],
+    "pooled_to_first": [
+     0.30657682679612125,
+     0.48630344438894924
+    ],
+    "censoring_range.lower": [
+     -0.20839452366581718,
+     -0.17048714051367173
+    ],
+    "censoring_range.upper": [
+     0.013553898990325636,
+     0.055118265716403034
+    ],
+    "censoring_range.observed_opportunities": [
+     0.04930600415688868,
+     0.078289764231085
+    ]
+   },
+   "undefined": {
+    "hazard.threshold": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "hazard.comparison": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "first": 0,
+    "pooled": 0,
+    "G4": 0,
+    "pooled_to_first": 0,
+    "censoring_range.lower": 0,
+    "censoring_range.upper": 0,
+    "censoring_range.observed_opportunities": 0
+   },
+   "level_of_merging": 0,
+   "empty_cell_weight": 0.015609756097560976,
+   "flagged": false
+  },
+  "Q4_only": {
+   "sequences": {
+    "threshold": 971,
+    "comparison": 6663
+   },
+   "at_risk": {
+    "threshold": [
+     971.0,
+     650.0,
+     468.0,
+     356.0
+    ],
+    "comparison": [
+     6663.0,
+     5296.0,
+     4108.0,
+     3160.0
+    ]
+   },
+   "endings": {
+    "threshold": {
+     "further foul": 0,
+     "sixth foul": 77,
+     "period end or ejection": 181
+    },
+    "comparison": {
+     "further foul": 950,
+     "sixth foul": 0,
+     "period end or ejection": 921
+    }
+   },
+   "estimate": {
+    "hazard.threshold": [
+     0.22245108135942326,
+     0.13743545144838754,
+     0.09535736928965577,
+     0.08226692050265849
+    ],
+    "hazard.comparison": [
+     0.08491601109266467,
+     0.08536483715008314,
+     0.09302056876442966,
+     0.09453767735537699
+    ],
+    "first": 0.1375350702667586,
+    "pooled": 0.05602447237087525,
+    "G4": -0.08151059789588334,
+    "pooled_to_first": 0.4073468117056398,
+    "censoring_range.lower": -0.18957775616790498,
+    "censoring_range.upper": 0.028714928326115274,
+    "censoring_range.observed_opportunities": 0.06843796000537027
+   },
+   "interval": {
+    "hazard.threshold": [
+     [
+      0.19629632102111522,
+      0.24926812936656947
+     ],
+     [
+      0.11265911751891651,
+      0.16323848741094613
+     ],
+     [
+      0.06711441232420383,
+      0.12335481632463223
+     ],
+     [
+      0.054992220224473386,
+      0.1133359576456383
+     ]
+    ],
+    "hazard.comparison": [
+     [
+      0.07705795317971235,
+      0.09338319852102486
+     ],
+     [
+      0.07697341158591185,
+      0.09350709011861888
+     ],
+     [
+      0.08215268602747709,
+      0.1049769389523233
+     ],
+     [
+      0.08258744840351356,
+      0.1056189448536409
+     ]
+    ],
+    "first": [
+     0.1099275210626998,
+     0.16532774680607673
+    ],
+    "pooled": [
+     0.04110920904594314,
+     0.07025885198323366
+    ],
+    "G4": [
+     -0.10235233654288126,
+     -0.060230567213305525
+    ],
+    "pooled_to_first": [
+     0.3220152586030738,
+     0.503208502691038
+    ],
+    "censoring_range.lower": [
+     -0.20950842074452045,
+     -0.17016952527432044
+    ],
+    "censoring_range.upper": [
+     0.007859622365284894,
+     0.05037624753243642
+    ],
+    "censoring_range.observed_opportunities": [
+     0.05310846309056549,
+     0.08287801286128202
+    ]
+   },
+   "undefined": {
+    "hazard.threshold": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "hazard.comparison": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "first": 0,
+    "pooled": 0,
+    "G4": 0,
+    "pooled_to_first": 0,
+    "censoring_range.lower": 0,
+    "censoring_range.upper": 0,
+    "censoring_range.observed_opportunities": 0
+   },
+   "level_of_merging": 0,
+   "empty_cell_weight": 0.016477857878475798,
+   "flagged": false
+  },
+  "fourth_fouls": {
+   "sequences": {
+    "threshold": 1025,
+    "comparison": 2229
+   },
+   "at_risk": {
+    "threshold": [
+     1025.0,
+     687.0,
+     498.0,
+     375.0
+    ],
+    "comparison": [
+     2229.0,
+     1755.0,
+     1369.0,
+     1020.0
+    ]
+   },
+   "endings": {
+    "threshold": {
+     "further foul": 0,
+     "sixth foul": 85,
+     "period end or ejection": 202
+    },
+    "comparison": {
+     "further foul": 301,
+     "sixth foul": 0,
+     "period end or ejection": 357
+    }
+   },
+   "estimate": {
+    "hazard.threshold": [
+     0.21560975609756095,
+     0.12978332305854434,
+     0.09118966083493574,
+     0.08014248900843146
+    ],
+    "hazard.comparison": [
+     0.0889908955911366,
+     0.09033455564448711,
+     0.1114745700426274,
+     0.09240441170225744
+    ],
+    "first": 0.12661886050642435,
+    "pooled": 0.043649261659577096,
+    "G4": -0.08296959884684725,
+    "pooled_to_first": 0.3447295409625206,
+    "censoring_range.lower": -0.19104627235850924,
+    "censoring_range.upper": 0.033020659125831714,
+    "censoring_range.observed_opportunities": 0.05627805532908335
+   },
+   "interval": {
+    "hazard.threshold": [
+     [
+      0.1910460497734748,
+      0.2399307198190473
+     ],
+     [
+      0.10555768824296263,
+      0.15422089534217268
+     ],
+     [
+      0.06445465238574881,
+      0.1169930323813261
+     ],
+     [
+      0.053231026934076005,
+      0.11124135785154106
+     ]
+    ],
+    "hazard.comparison": [
+     [
+      0.07646165145981701,
+      0.1015329210086025
+     ],
+     [
+      0.07727443395365141,
+      0.10324163451674663
+     ],
+     [
+      0.0926253631652116,
+      0.1305293640230073
+     ],
+     [
+      0.07394797508799392,
+      0.11246454182888856
+     ]
+    ],
+    "first": [
+     0.09925860720947587,
+     0.1547986125799274
+    ],
+    "pooled": [
+     0.028032240723208326,
+     0.058815544815449955
+    ],
+    "G4": [
+     -0.1070469927532645,
+     -0.059523102017512756
+    ],
+    "pooled_to_first": [
+     0.2459903588505506,
+     0.4519630467964497
+    ],
+    "censoring_range.lower": [
+     -0.21407493641728706,
+     -0.16929984969543865
+    ],
+    "censoring_range.upper": [
+     0.009845739475293524,
+     0.056651748482906765
+    ],
+    "censoring_range.observed_opportunities": [
+     0.04117604442157572,
+     0.0720825102585945
+    ]
+   },
+   "undefined": {
+    "hazard.threshold": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "hazard.comparison": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "first": 0,
+    "pooled": 0,
+    "G4": 0,
+    "pooled_to_first": 0,
+    "censoring_range.lower": 0,
+    "censoring_range.upper": 0,
+    "censoring_range.observed_opportunities": 0
+   },
+   "level_of_merging": 0,
+   "empty_cell_weight": 0.012682926829268294,
+   "flagged": false
+  },
+  "first_fouls": {
+   "sequences": {
+    "threshold": 1025,
+    "comparison": 2744
+   },
+   "at_risk": {
+    "threshold": [
+     1025.0,
+     687.0,
+     498.0,
+     375.0
+    ],
+    "comparison": [
+     2744.0,
+     2138.0,
+     1634.0,
+     1242.0
+    ]
+   },
+   "endings": {
+    "threshold": {
+     "further foul": 0,
+     "sixth foul": 85,
+     "period end or ejection": 202
+    },
+    "comparison": {
+     "further foul": 400,
+     "sixth foul": 0,
+     "period end or ejection": 548
+    }
+   },
+   "estimate": {
+    "hazard.threshold": [
+     0.21560975609756095,
+     0.12978332305854434,
+     0.09118966083493574,
+     0.08014248900843146
+    ],
+    "hazard.comparison": [
+     0.08411649135196564,
+     0.0840250452002641,
+     0.0875849640171561,
+     0.08430521287579573
+    ],
+    "first": 0.1314932647455953,
+    "pooled": 0.05411531977666999,
+    "G4": -0.07737794496892532,
+    "pooled_to_first": 0.4115444230650811,
+    "censoring_range.lower": -0.18460630911017264,
+    "censoring_range.upper": 0.03681230035360561,
+    "censoring_range.observed_opportunities": 0.06710725553592073
+   },
+   "interval": {
+    "hazard.threshold": [
+     [
+      0.19112967239139844,
+      0.23984389912196982
+     ],
+     [
+      0.10630873330101422,
+      0.15391659632293658
+     ],
+     [
+      0.06455921265964416,
+      0.117024993702682
+     ],
+     [
+      0.053301025487375385,
+      0.11118698182902371
+     ]
+    ],
+    "hazard.comparison": [
+     [
+      0.06798978197057358,
+      0.10019713417588068
+     ],
+     [
+      0.06286918757022585,
+      0.10065162383954473
+     ],
+     [
+      0.06511331928456922,
+      0.11119364313021463
+     ],
+     [
+      0.06191809470009381,
+      0.1105096154433949
+     ]
+    ],
+    "first": [
+     0.10199620605185226,
+     0.15954744074239927
+    ],
+    "pooled": [
+     0.03778480916526114,
+     0.07223605644360705
+    ],
+    "G4": [
+     -0.10108845780944789,
+     -0.05332292520552019
+    ],
+    "pooled_to_first": [
+     0.30650707024671886,
+     0.5425420618764036
+    ],
+    "censoring_range.lower": [
+     -0.2097291173127381,
+     -0.16087743818363714
+    ],
+    "censoring_range.upper": [
+     0.013748935783483825,
+     0.060553969487816446
+    ],
+    "censoring_range.observed_opportunities": [
+     0.05054593436461203,
+     0.08278337279973594
+    ]
+   },
+   "undefined": {
+    "hazard.threshold": [
+     27,
+     27,
+     27,
+     27
+    ],
+    "hazard.comparison": [
+     27,
+     27,
+     27,
+     27
+    ],
+    "first": 27,
+    "pooled": 27,
+    "G4": 27,
+    "pooled_to_first": 27,
+    "censoring_range.lower": 27,
+    "censoring_range.upper": 27,
+    "censoring_range.observed_opportunities": 27
+   },
+   "level_of_merging": 0,
+   "empty_cell_weight": 0.04878048780487805,
+   "flagged": false
+  }
+ }
+}
