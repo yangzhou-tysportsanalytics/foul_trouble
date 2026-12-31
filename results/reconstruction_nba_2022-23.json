@@ -1,0 +1,36 @@
+{
+ "games": 1230,
+ "agreement_with_box_score_minutes": 0.9998593452763577,
+ "total_error_seconds": 5020.0,
+ "games_with_total_error_over_120_seconds": {
+  "22200023": 279.0,
+  "22200211": 127.0,
+  "22200267": 136.0,
+  "22200424": 156.0,
+  "22200438": 142.0,
+  "22200704": 121.0,
+  "22200711": 170.0,
+  "22200741": 336.0,
+  "22200765": 600.0,
+  "22201103": 122.0,
+  "22201109": 255.0,
+  "22201194": 600.0,
+  "22201205": 600.0
+ },
+ "overtime_games": 79,
+ "opportunity_records": 676859,
+ "clock times with a foul and a substitution": 19591,
+ "foul listed first": 19496,
+ "games whose order would change if sorted by event number": 1216,
+ "fouls that differ from the box score": 0,
+ "share_of_records_of_players_who_could_not_be_replaced": 0.01741573946715638,
+ "substitutions_by_opportunity_type": {
+  "free throw": 0.3908082408874802,
+  "timeout": 0.2510125022010917,
+  "foul": 0.19114280683218876,
+  "turnover": 0.06701884134530728,
+  "missed shot or rebound": 0.05407642190526501,
+  "substitution only": 0.03771790808240887,
+  "other stoppage": 0.008223278746258144
+ }
+}

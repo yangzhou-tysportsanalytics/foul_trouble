@@ -1,0 +1,2108 @@
+{
+ "2022-23": {
+  "Q3": {
+   "steps_and_censoring": {
+    "estimate": {
+     "steps.contribution": [
+      -0.12614383122018288,
+      -0.04322056403077838,
+      -0.00930719895948634
+     ],
+     "steps.first_step_share": 0.7060094346704318,
+     "censoring_range.lower": -0.2897164161016938,
+     "censoring_range.upper": -0.07005367965154269,
+     "censoring_range.observed_opportunities": 0.23035335269372834
+    },
+    "interval": {
+     "steps.contribution": [
+      [
+       -0.1515013903596074,
+       -0.1017419279437862
+      ],
+      [
+       -0.05888480669029802,
+       -0.02855933101090117
+      ],
+      [
+       -0.01617153078038564,
+       -0.0021204193408894587
+      ]
+     ],
+     "steps.first_step_share": [
+      0.615375827137158,
+      0.789561309970663
+     ],
+     "censoring_range.lower": [
+      -0.305941994385532,
+      -0.2729274840678616
+     ],
+     "censoring_range.upper": [
+      -0.09003665131878395,
+      -0.04951273253113982
+     ],
+     "censoring_range.observed_opportunities": [
+      0.2088944301712535,
+      0.25406141817317945
+     ]
+    }
+   },
+   "resampling": {
+    "player": {
+     "clusters": 503,
+     "interval": {
+      "G4": [
+       -0.19966610182957154,
+       -0.15472038072641212
+      ],
+      "B_threshold": [
+       -0.19306942678329755,
+       -0.14682663709822324
+      ]
+     },
+     "undefined": {
+      "G4": 0,
+      "B_threshold": 0
+     }
+    },
+    "team_season": {
+     "clusters": 30,
+     "interval": {
+      "G4": [
+       -0.20259081194854286,
+       -0.1514335949815027
+      ],
+      "B_threshold": [
+       -0.19887940562073622,
+       -0.1407142665218624
+      ]
+     },
+     "undefined": {
+      "G4": 0,
+      "B_threshold": 0
+     }
+    }
+   },
+   "without_large_errors": {
+    "estimate": {
+     "first": 0.37318365302441414,
+     "pooled": 0.19579862007322651,
+     "G4": -0.17738503295118763,
+     "pooled_to_first": 0.5246709454886469
+    },
+    "interval": {
+     "first": [
+      0.34373238537205175,
+      0.39929721624079245
+     ],
+     "pooled": [
+      0.1744883122466985,
+      0.21733400314292964
+     ],
+     "G4": [
+      -0.19502389042488522,
+      -0.15861130537196444
+     ],
+     "pooled_to_first": [
+      0.4887306151542974,
+      0.5616347647838039
+     ]
+    },
+    "undefined": {
+     "first": 0,
+     "pooled": 0,
+     "G4": 0,
+     "pooled_to_first": 0
+    },
+    "sequences": {
+     "threshold": 1315,
+     "comparison": 7708
+    },
+    "level_of_merging": 0,
+    "empty_cell_weight": 0.08136882129277566,
+    "flagged": false
+   },
+   "by_foul_number": {
+    "4 v. 2": {
+     "estimate": {
+      "first": 0.3836058021260983,
+      "pooled": 0.20163979293836773,
+      "G4": -0.18196600918773057,
+      "pooled_to_first": 0.5256432301617925
+     },
+     "interval": {
+      "first": [
+       0.35461232781016966,
+       0.41405760211826953
+      ],
+      "pooled": [
+       0.18115996717610502,
+       0.22331275110238197
+      ],
+      "G4": [
+       -0.20182927009110563,
+       -0.16250479606635035
+      ],
+      "pooled_to_first": [
+       0.4896958916311721,
+       0.5614106846277255
+      ]
+     },
+     "undefined": {
+      "first": 0,
+      "pooled": 0,
+      "G4": 0,
+      "pooled_to_first": 0
+     },
+     "sequences": {
+      "threshold": 1334,
+      "comparison": 4548
+     },
+     "level_of_merging": 0,
+     "empty_cell_weight": 0.08095952023988005,
+     "flagged": false
+    },
+    "4 v. 3": {
+     "estimate": {
+      "first": 0.3642465848337314,
+      "pooled": 0.18916501694046195,
+      "G4": -0.17508156789326945,
+      "pooled_to_first": 0.5193323007456901
+     },
+     "interval": {
+      "first": [
+       0.33561313329312276,
+       0.39426681541726694
+      ],
+      "pooled": [
+       0.16909706675419692,
+       0.21298174122539995
+      ],
+      "G4": [
+       -0.19452935986993136,
+       -0.15446366678679377
+      ],
+      "pooled_to_first": [
+       0.48214553875536625,
+       0.5643517922665764
+      ]
+     },
+     "undefined": {
+      "first": 0,
+      "pooled": 0,
+      "G4": 0,
+      "pooled_to_first": 0
+     },
+     "sequences": {
+      "threshold": 1334,
+      "comparison": 3245
+     },
+     "level_of_merging": 0,
+     "empty_cell_weight": 0.08095952023988005,
+     "flagged": false
+    }
+   },
+   "by_starting_status": {
+    "starters": {
+     "estimate": {
+      "first": 0.446141815797669,
+      "pooled": 0.2655359062613065,
+      "G4": -0.18060590953636246,
+      "pooled_to_first": 0.5951827353070407
+     },
+     "interval": {
+      "first": [
+       0.41362114161206404,
+       0.4798918184916978
+      ],
+      "pooled": [
+       0.23791257744638128,
+       0.29348696310313765
+      ],
+      "G4": [
+       -0.20219313948791856,
+       -0.15965253015268757
+      ],
+      "pooled_to_first": [
+       0.5533062361675167,
+       0.6345969561905753
+      ]
+     },
+     "undefined": {
+      "first": 0,
+      "pooled": 0,
+      "G4": 0,
+      "pooled_to_first": 0
+     },
+     "sequences": {
+      "threshold": 1019,
+      "comparison": 5321
+     },
+     "level_of_merging": 0,
+     "empty_cell_weight": 0.10598626104023552,
+     "flagged": true
+    },
+    "non_starters": {
+     "estimate": {
+      "first": 0.14446492098028985,
+      "pooled": 0.06566705966013482,
+      "G4": -0.07879786132015502,
+      "pooled_to_first": 0.4545536675238562
+     },
+     "interval": {
+      "first": [
+       0.10486814719030711,
+       0.19089386447815143
+      ],
+      "pooled": [
+       0.04353512779332679,
+       0.09263114118541715
+      ],
+      "G4": [
+       -0.11575975011779403,
+       -0.04303326617665217
+      ],
+      "pooled_to_first": [
+       0.3227084945621833,
+       0.6167106892701846
+      ]
+     },
+     "undefined": {
+      "first": 0,
+      "pooled": 0,
+      "G4": 0,
+      "pooled_to_first": 0
+     },
+     "sequences": {
+      "threshold": 315,
+      "comparison": 2472
+     },
+     "level_of_merging": 0,
+     "empty_cell_weight": 0.0,
+     "flagged": false
+    },
+    "difference": {
+     "estimate": {
+      "first": 0.30167689481737914,
+      "pooled": 0.1998688466011717,
+      "G4": -0.10180804821620744
+     },
+     "interval": {
+      "first": [
+       0.2472261631526846,
+       0.35185748755294616
+      ],
+      "pooled": [
+       0.16303104728215323,
+       0.23741954161515902
+      ],
+      "G4": [
+       -0.1395782099732019,
+       -0.06290582685454385
+      ]
+     },
+     "undefined": {
+      "first": 0,
+      "pooled": 0,
+      "G4": 0
+     },
+     "flagged": true
+    }
+   }
+  },
+  "Q4OT": {
+   "steps_and_censoring": {
+    "estimate": {
+     "steps.contribution": [
+      0.007905074619626553,
+      -0.014263314052608231,
+      -0.00033951424182399005
+     ],
+     "steps.first_step_share": -1.180257591341759,
+     "censoring_range.lower": -0.11209464173571099,
+     "censoring_range.upper": 0.0982675899737552,
+     "censoring_range.observed_opportunities": 0.0064550218733920445
+    },
+    "interval": {
+     "steps.contribution": [
+      [
+       -0.006749925127622031,
+       0.020906753712075433
+      ],
+      [
+       -0.023512656759162,
+       -0.004434185598103863
+      ],
+      [
+       -0.005222254609265615,
+       0.004460702809748837
+      ]
+     ],
+     "steps.first_step_share": [
+      -21.75073205748325,
+      23.752150774042743
+     ],
+     "censoring_range.lower": [
+      -0.12361554247413585,
+      -0.10150243951567786
+     ],
+     "censoring_range.upper": [
+      0.08652954087817202,
+      0.11004374999745292
+     ],
+     "censoring_range.observed_opportunities": [
+      -0.0006991135040784099,
+      0.013004405203823151
+     ]
+    }
+   },
+   "resampling": {
+    "player": {
+     "clusters": 503,
+     "interval": {
+      "G4": [
+       -0.01724860178721471,
+       0.003484285400908188
+      ],
+      "B_threshold": [
+       -0.009941141270029309,
+       0.007754070916966998
+      ]
+     },
+     "undefined": {
+      "G4": 0,
+      "B_threshold": 0
+     }
+    },
+    "team_season": {
+     "clusters": 30,
+     "interval": {
+      "G4": [
+       -0.018805337599913815,
+       0.005858367679116718
+      ],
+      "B_threshold": [
+       -0.011120947298062603,
+       0.00946156781226434
+      ]
+     },
+     "undefined": {
+      "G4": 0,
+      "B_threshold": 0
+     }
+    }
+   },
+   "without_large_errors": {
+    "estimate": {
+     "first": 0.010199341705828924,
+     "pooled": 0.003143201321958722,
+     "G4": -0.007056140383870202,
+     "pooled_to_first": null
+    },
+    "interval": {
+     "first": [
+      -0.0014440454791496524,
+      0.022333367035484233
+     ],
+     "pooled": [
+      -0.004408179536889473,
+      0.010972905755061081
+     ],
+     "G4": [
+      -0.01775389017582192,
+      0.0030895520065368693
+     ],
+     "pooled_to_first": null
+    },
+    "undefined": {
+     "first": 0,
+     "pooled": 0,
+     "G4": 0,
+     "pooled_to_first": 0
+    },
+    "sequences": {
+     "threshold": 2586,
+     "comparison": 7151
+    },
+    "level_of_merging": 0,
+    "empty_cell_weight": 0.02088167053364269,
+    "flagged": false
+   },
+   "by_foul_number": {
+    "4 v. 2": {
+     "estimate": {
+      "first": 0.015182456000458644,
+      "pooled": 0.006345163792571301,
+      "G4": -0.008837292207887343,
+      "pooled_to_first": 0.4179273625017995
+     },
+     "interval": {
+      "first": [
+       0.0021624012474648294,
+       0.028172208162716664
+      ],
+      "pooled": [
+       -0.0017932184041466002,
+       0.013627141731956699
+      ],
+      "G4": [
+       -0.020971788667634994,
+       0.0022267185756174278
+      ],
+      "pooled_to_first": [
+       -0.1930693311613994,
+       1.4574395411859342
+      ]
+     },
+     "undefined": {
+      "first": 17,
+      "pooled": 17,
+      "G4": 17,
+      "pooled_to_first": 17
+     },
+     "sequences": {
+      "threshold": 2613,
+      "comparison": 3646
+     },
+     "level_of_merging": 0,
+     "empty_cell_weight": 0.02066590126291619,
+     "flagged": false
+    },
+    "4 v. 3": {
+     "estimate": {
+      "first": 0.007547639741487422,
+      "pooled": 0.001272564583366123,
+      "G4": -0.006275075158121299,
+      "pooled_to_first": null
+     },
+     "interval": {
+      "first": [
+       -0.005597893737464992,
+       0.02067225298392256
+      ],
+      "pooled": [
+       -0.006676163330477194,
+       0.009079040448632251
+      ],
+      "G4": [
+       -0.018629993365431606,
+       0.006312702226572711
+      ],
+      "pooled_to_first": null
+     },
+     "undefined": {
+      "first": 0,
+      "pooled": 0,
+      "G4": 0,
+      "pooled_to_first": 0
+     },
+     "sequences": {
+      "threshold": 2613,
+      "comparison": 3602
+     },
+     "level_of_merging": 0,
+     "empty_cell_weight": 0.02066590126291619,
+     "flagged": false
+    }
+   },
+   "by_starting_status": {
+    "starters": {
+     "estimate": {
+      "first": 0.005020372099091452,
+      "pooled": 0.0016602681463108795,
+      "G4": -0.003360103952780573,
+      "pooled_to_first": null
+     },
+     "interval": {
+      "first": [
+       -0.007642086931125563,
+       0.01869057401413397
+      ],
+      "pooled": [
+       -0.005975018951138333,
+       0.008947603118642513
+      ],
+      "G4": [
+       -0.016205830229769094,
+       0.007672381467853753
+      ],
+      "pooled_to_first": null
+     },
+     "undefined": {
+      "first": 0,
+      "pooled": 0,
+      "G4": 0,
+      "pooled_to_first": 0
+     },
+     "sequences": {
+      "threshold": 1771,
+      "comparison": 3798
+     },
+     "level_of_merging": 0,
+     "empty_cell_weight": 0.012422360248447204,
+     "flagged": false
+    },
+    "non_starters": {
+     "estimate": {
+      "first": 0.022005478675984125,
+      "pooled": 0.009533622565086233,
+      "G4": -0.012471856110897891,
+      "pooled_to_first": null
+     },
+     "interval": {
+      "first": [
+       -0.0037106347333923256,
+       0.047992217332025355
+      ],
+      "pooled": [
+       -0.004915758868948613,
+       0.025008219910890694
+      ],
+      "G4": [
+       -0.03373959091783903,
+       0.010917712569902177
+      ],
+      "pooled_to_first": null
+     },
+     "undefined": {
+      "first": 0,
+      "pooled": 0,
+      "G4": 0,
+      "pooled_to_first": 0
+     },
+     "sequences": {
+      "threshold": 842,
+      "comparison": 3450
+     },
+     "level_of_merging": 0,
+     "empty_cell_weight": 0.03800475059382423,
+     "flagged": false
+    },
+    "difference": {
+     "estimate": {
+      "first": -0.016985106576892672,
+      "pooled": -0.007873354418775354,
+      "G4": 0.009111752158117319
+     },
+     "interval": {
+      "first": [
+       -0.04514516667762975,
+       0.012322393420589897
+      ],
+      "pooled": [
+       -0.025958435487037596,
+       0.0093185509354023
+      ],
+      "G4": [
+       -0.017785429514068436,
+       0.03352323536996291
+      ]
+     },
+     "undefined": {
+      "first": 0,
+      "pooled": 0,
+      "G4": 0
+     },
+     "flagged": false
+    }
+   }
+  },
+  "first_half": {
+   "second foul, Q1": {
+    "estimate": {
+     "first": 0.30273736012598507,
+     "pooled": 0.1601213957398206,
+     "G4": -0.14261596438616447,
+     "pooled_to_first": 0.528911911213025
+    },
+    "interval": {
+     "first": [
+      0.27938580007408065,
+      0.32413521990980776
+     ],
+     "pooled": [
+      0.1406257900352403,
+      0.17916894740115047
+     ],
+     "G4": [
+      -0.16591500536337928,
+      -0.11965080191352001
+     ],
+     "pooled_to_first": [
+      0.4711374366317995,
+      0.589178960655641
+     ]
+    },
+    "undefined": {
+     "first": 48,
+     "pooled": 48,
+     "G4": 48,
+     "pooled_to_first": 48
+    },
+    "sequences": {
+     "threshold": 1627,
+     "comparison": 8452
+    },
+    "level_of_merging": 0,
+    "empty_cell_weight": 0.040565457897971724,
+    "flagged": false
+   },
+   "third foul, Q2": {
+    "estimate": {
+     "first": 0.5695130719875218,
+     "pooled": 0.4133012554106772,
+     "G4": -0.15621181657684458,
+     "pooled_to_first": 0.725709866444879
+    },
+    "interval": {
+     "first": [
+      0.5435587991079583,
+      0.5975285191804223
+     ],
+     "pooled": [
+      0.37868239078967003,
+      0.44091558259218677
+     ],
+     "G4": [
+      -0.18258140182023525,
+      -0.13748066918869908
+     ],
+     "pooled_to_first": [
+      0.6797797732264508,
+      0.75870552239687
+     ]
+    },
+    "undefined": {
+     "first": 0,
+     "pooled": 0,
+     "G4": 0,
+     "pooled_to_first": 0
+    },
+    "sequences": {
+     "threshold": 1385,
+     "comparison": 6418
+    },
+    "level_of_merging": 0,
+    "empty_cell_weight": 0.155956678700361,
+    "flagged": true
+   }
+  },
+  "from_point_estimates": {
+   "drift_share": {
+    "0.05": 0.9445409638716938,
+    "0.10": 0.8862384821571319,
+    "0.25": 0.6927747413490328,
+    "0.50": 0.2982897005927255
+   },
+   "hazard_ratio": 0.5196192942612161,
+   "drift_without_selection": 0.654658861962831,
+   "unrecorded_stoppages": {
+    "upper_limit_of_G4": -0.10915767373671027,
+    "difference_within_four_opportunities": 0.343904563464517
+   }
+  }
+ },
+ "2023-24": {
+  "Q3": {
+   "steps_and_censoring": {
+    "estimate": {
+     "steps.contribution": [
+      -0.16129509140611656,
+      -0.029673243584739124,
+      -0.004411633760595788
+     ],
+     "steps.first_step_share": 0.8255456914895136,
+     "censoring_range.lower": -0.3057547867380027,
+     "censoring_range.upper": -0.07601514764702533,
+     "censoring_range.observed_opportunities": 0.24138670365814638
+    },
+    "interval": {
+     "steps.contribution": [
+      [
+       -0.1875810748450854,
+       -0.1362157394200508
+      ],
+      [
+       -0.048173138604540124,
+       -0.01296946768477124
+      ],
+      [
+       -0.013435360105788965,
+       0.0045053626139755715
+      ]
+     ],
+     "steps.first_step_share": [
+      0.7373804115536947,
+      0.8976042132167117
+     ],
+     "censoring_range.lower": [
+      -0.3241258380268536,
+      -0.28724450008550007
+     ],
+     "censoring_range.upper": [
+      -0.0970872129879925,
+      -0.05602792493017734
+     ],
+     "censoring_range.observed_opportunities": [
+      0.21710452536404848,
+      0.2667810272012769
+     ]
+    }
+   },
+   "resampling": {
+    "player": {
+     "clusters": 516,
+     "interval": {
+      "G4": [
+       -0.21629779190954057,
+       -0.17225465614165
+      ],
+      "B_threshold": [
+       -0.20795334081841682,
+       -0.16733827814131036
+      ]
+     },
+     "undefined": {
+      "G4": 0,
+      "B_threshold": 0
+     }
+    },
+    "team_season": {
+     "clusters": 30,
+     "interval": {
+      "G4": [
+       -0.2192038377971218,
+       -0.1677815381821963
+      ],
+      "B_threshold": [
+       -0.21257235339797625,
+       -0.15878353598314657
+      ]
+     },
+     "undefined": {
+      "G4": 0,
+      "B_threshold": 0
+     }
+    }
+   },
+   "without_large_errors": {
+    "estimate": {
+     "first": 0.39460790273347446,
+     "pooled": 0.2006260907531454,
+     "G4": -0.19398181198032907,
+     "pooled_to_first": 0.5084188364282506
+    },
+    "interval": {
+     "first": [
+      0.3647763862342561,
+      0.4235634507640675
+     ],
+     "pooled": [
+      0.17752606331974286,
+      0.22348535243611162
+     ],
+     "G4": [
+      -0.21283766594584122,
+      -0.17453620111657317
+     ],
+     "pooled_to_first": [
+      0.46951459777339,
+      0.5468933038229228
+     ]
+    },
+    "undefined": {
+     "first": 0,
+     "pooled": 0,
+     "G4": 0,
+     "pooled_to_first": 0
+    },
+    "sequences": {
+     "threshold": 1177,
+     "comparison": 7297
+    },
+    "level_of_merging": 0,
+    "empty_cell_weight": 0.04333050127442651,
+    "flagged": false
+   },
+   "by_foul_number": {
+    "4 v. 2": {
+     "estimate": {
+      "first": 0.40139551782404737,
+      "pooled": 0.2024029630860203,
+      "G4": -0.19899255473802707,
+      "pooled_to_first": 0.5042481893750096
+     },
+     "interval": {
+      "first": [
+       0.37111393797829867,
+       0.43223125180799293
+      ],
+      "pooled": [
+       0.1791392731603718,
+       0.22887882853471736
+      ],
+      "G4": [
+       -0.21931147973087395,
+       -0.17937535365305152
+      ],
+      "pooled_to_first": [
+       0.46599710513429615,
+       0.5481243169477308
+      ]
+     },
+     "undefined": {
+      "first": 0,
+      "pooled": 0,
+      "G4": 0,
+      "pooled_to_first": 0
+     },
+     "sequences": {
+      "threshold": 1187,
+      "comparison": 4306
+     },
+     "level_of_merging": 0,
+     "empty_cell_weight": 0.04296545914069082,
+     "flagged": false
+    },
+    "4 v. 3": {
+     "estimate": {
+      "first": 0.38802141706114823,
+      "pooled": 0.19678653479551295,
+      "G4": -0.1912348822656353,
+      "pooled_to_first": 0.5071537965248485
+     },
+     "interval": {
+      "first": [
+       0.3567073668737131,
+       0.41893930034707927
+      ],
+      "pooled": [
+       0.17451801376484055,
+       0.22081331348404168
+      ],
+      "G4": [
+       -0.2120701961724963,
+       -0.1704536525179906
+      ],
+      "pooled_to_first": [
+       0.4655370374297209,
+       0.5520765437132298
+      ]
+     },
+     "undefined": {
+      "first": 1,
+      "pooled": 1,
+      "G4": 1,
+      "pooled_to_first": 1
+     },
+     "sequences": {
+      "threshold": 1187,
+      "comparison": 3049
+     },
+     "level_of_merging": 0,
+     "empty_cell_weight": 0.05054759898904802,
+     "flagged": false
+    }
+   },
+   "by_starting_status": {
+    "starters": {
+     "estimate": {
+      "first": 0.4688055081040463,
+      "pooled": 0.279151928692464,
+      "G4": -0.18965357941158228,
+      "pooled_to_first": 0.5954536025428039
+     },
+     "interval": {
+      "first": [
+       0.4369950840822565,
+       0.5040613628076918
+      ],
+      "pooled": [
+       0.24900946367472834,
+       0.31202476687935116
+      ],
+      "G4": [
+       -0.21084854821254287,
+       -0.16937917365091007
+      ],
+      "pooled_to_first": [
+       0.5583477802552969,
+       0.6387566248383648
+      ]
+     },
+     "undefined": {
+      "first": 0,
+      "pooled": 0,
+      "G4": 0,
+      "pooled_to_first": 0
+     },
+     "sequences": {
+      "threshold": 902,
+      "comparison": 5103
+     },
+     "level_of_merging": 0,
+     "empty_cell_weight": 0.0565410199556541,
+     "flagged": false
+    },
+    "non_starters": {
+     "estimate": {
+      "first": 0.16238692122359533,
+      "pooled": 0.06390422225108836,
+      "G4": -0.09848269897250697,
+      "pooled_to_first": 0.3935305982129974
+     },
+     "interval": {
+      "first": [
+       0.11591616756140456,
+       0.20895343221303667
+      ],
+      "pooled": [
+       0.03839920973667513,
+       0.0921342290838376
+      ],
+      "G4": [
+       -0.13846299407272336,
+       -0.05796755285970489
+      ],
+      "pooled_to_first": [
+       0.2590532170095887,
+       0.546064165552508
+      ]
+     },
+     "undefined": {
+      "first": 0,
+      "pooled": 0,
+      "G4": 0,
+      "pooled_to_first": 0
+     },
+     "sequences": {
+      "threshold": 285,
+      "comparison": 2252
+     },
+     "level_of_merging": 0,
+     "empty_cell_weight": 0.0,
+     "flagged": false
+    },
+    "difference": {
+     "estimate": {
+      "first": 0.306418586880451,
+      "pooled": 0.21524770644137567,
+      "G4": -0.09117088043907531
+     },
+     "interval": {
+      "first": [
+       0.25228264120284827,
+       0.3627816197938863
+      ],
+      "pooled": [
+       0.17679719891055865,
+       0.25712433248940053
+      ],
+      "G4": [
+       -0.13374575008320566,
+       -0.04745814248074766
+      ]
+     },
+     "undefined": {
+      "first": 0,
+      "pooled": 0,
+      "G4": 0
+     },
+     "flagged": false
+    }
+   }
+  },
+  "Q4OT": {
+   "steps_and_censoring": {
+    "estimate": {
+     "steps.contribution": [
+      -0.00896818906651227,
+      0.001734841483260495,
+      0.0037587051494542122
+     ],
+     "steps.first_step_share": 2.5810394126542144,
+     "censoring_range.lower": -0.11360309785075208,
+     "censoring_range.upper": 0.09544379737618185,
+     "censoring_range.observed_opportunities": 0.00778985717195195
+    },
+    "interval": {
+     "steps.contribution": [
+      [
+       -0.02431540271480127,
+       0.005543187987951215
+      ],
+      [
+       -0.008594040450552743,
+       0.011653572494296507
+      ],
+      [
+       -0.0026492727096184814,
+       0.010163151069035476
+      ]
+     ],
+     "steps.first_step_share": [
+      -12.751819417908141,
+      16.36376467517103
+     ],
+     "censoring_range.lower": [
+      -0.12555857925800476,
+      -0.10094304676138592
+     ],
+     "censoring_range.upper": [
+      0.08342684657712636,
+      0.10786819394673436
+     ],
+     "censoring_range.observed_opportunities": [
+      -0.00030771147032351387,
+      0.015315370784943806
+     ]
+    }
+   },
+   "resampling": {
+    "player": {
+     "clusters": 516,
+     "interval": {
+      "G4": [
+       -0.016375672160478118,
+       0.008145224871435942
+      ],
+      "B_threshold": [
+       -0.005332741054279854,
+       0.01590876577969474
+      ]
+     },
+     "undefined": {
+      "G4": 0,
+      "B_threshold": 0
+     }
+    },
+    "team_season": {
+     "clusters": 30,
+     "interval": {
+      "G4": [
+       -0.014270853866936033,
+       0.006329594215711335
+      ],
+      "B_threshold": [
+       -0.005962921624493217,
+       0.017589877115520236
+      ]
+     },
+     "undefined": {
+      "G4": 0,
+      "B_threshold": 0
+     }
+    }
+   },
+   "without_large_errors": {
+    "estimate": {
+     "first": 0.01383370885391133,
+     "pooled": 0.01031609263001633,
+     "G4": -0.003517616223895001,
+     "pooled_to_first": null
+    },
+    "interval": {
+     "first": [
+      -0.00012852961202855455,
+      0.026872183668757016
+     ],
+     "pooled": [
+      0.0018780009685944242,
+      0.01795613708455472
+     ],
+     "G4": [
+      -0.015703752020604166,
+      0.00918945245792723
+     ],
+     "pooled_to_first": null
+    },
+    "undefined": {
+     "first": 0,
+     "pooled": 0,
+     "G4": 0,
+     "pooled_to_first": 0
+    },
+    "sequences": {
+     "threshold": 2250,
+     "comparison": 6728
+    },
+    "level_of_merging": 0,
+    "empty_cell_weight": 0.008,
+    "flagged": false
+   },
+   "by_foul_number": {
+    "4 v. 2": {
+     "estimate": {
+      "first": 0.019741347732060932,
+      "pooled": 0.01303015241039815,
+      "G4": -0.006711195321662783,
+      "pooled_to_first": 0.6600437106548979
+     },
+     "interval": {
+      "first": [
+       0.004966063614866664,
+       0.03460501250296967
+      ],
+      "pooled": [
+       0.003342065595601693,
+       0.02215004976669111
+      ],
+      "G4": [
+       -0.02097403497521444,
+       0.0069079527323012615
+      ],
+      "pooled_to_first": [
+       0.19892537939659005,
+       2.347976434562625
+      ]
+     },
+     "undefined": {
+      "first": 3,
+      "pooled": 3,
+      "G4": 3,
+      "pooled_to_first": 3
+     },
+     "sequences": {
+      "threshold": 2263,
+      "comparison": 3539
+     },
+     "level_of_merging": 0,
+     "empty_cell_weight": 0.0136986301369863,
+     "flagged": false
+    },
+    "4 v. 3": {
+     "estimate": {
+      "first": 0.008040120257997274,
+      "pooled": 0.007501960997389243,
+      "G4": -0.0005381592606080315,
+      "pooled_to_first": null
+     },
+     "interval": {
+      "first": [
+       -0.0073844114541387895,
+       0.022625114190187534
+      ],
+      "pooled": [
+       -0.0016290707905668497,
+       0.01572869607908292
+      ],
+      "G4": [
+       -0.014504660626252348,
+       0.013338145880734663
+      ],
+      "pooled_to_first": null
+     },
+     "undefined": {
+      "first": 23,
+      "pooled": 23,
+      "G4": 23,
+      "pooled_to_first": 23
+     },
+     "sequences": {
+      "threshold": 2263,
+      "comparison": 3240
+     },
+     "level_of_merging": 0,
+     "empty_cell_weight": 0.007954043305346884,
+     "flagged": false
+    }
+   },
+   "by_starting_status": {
+    "starters": {
+     "estimate": {
+      "first": 0.016335530206135984,
+      "pooled": 0.004678296203463453,
+      "G4": -0.011657234002672531,
+      "pooled_to_first": 0.2863877783229945
+     },
+     "interval": {
+      "first": [
+       0.001975185116808492,
+       0.030298762550515737
+      ],
+      "pooled": [
+       -0.005290291879153468,
+       0.012971845952846018
+      ],
+      "G4": [
+       -0.02705965240430717,
+       0.002299520234280559
+      ],
+      "pooled_to_first": [
+       -0.7593241950649758,
+       1.2849969969542259
+      ]
+     },
+     "undefined": {
+      "first": 0,
+      "pooled": 0,
+      "G4": 0,
+      "pooled_to_first": 0
+     },
+     "sequences": {
+      "threshold": 1522,
+      "comparison": 3630
+     },
+     "level_of_merging": 0,
+     "empty_cell_weight": 0.005913272010512484,
+     "flagged": false
+    },
+    "non_starters": {
+     "estimate": {
+      "first": 0.00883451914209299,
+      "pooled": 0.02405513366006494,
+      "G4": 0.01522061451797195,
+      "pooled_to_first": null
+     },
+     "interval": {
+      "first": [
+       -0.017694435379315282,
+       0.035713025052487184
+      ],
+      "pooled": [
+       0.007499174328539994,
+       0.04059365532486394
+      ],
+      "G4": [
+       -0.009830041051089209,
+       0.039160126036151814
+      ],
+      "pooled_to_first": null
+     },
+     "undefined": {
+      "first": 0,
+      "pooled": 0,
+      "G4": 0,
+      "pooled_to_first": 0
+     },
+     "sequences": {
+      "threshold": 741,
+      "comparison": 3149
+     },
+     "level_of_merging": 0,
+     "empty_cell_weight": 0.012145748987854251,
+     "flagged": false
+    },
+    "difference": {
+     "estimate": {
+      "first": 0.007501011064042995,
+      "pooled": -0.019376837456601487,
+      "G4": -0.02687784852064448
+     },
+     "interval": {
+      "first": [
+       -0.022125472870735487,
+       0.037831271084554544
+      ],
+      "pooled": [
+       -0.03832543121454239,
+       -0.0015736830985539124
+      ],
+      "G4": [
+       -0.05459027500394297,
+       0.0008143628515613122
+      ]
+     },
+     "undefined": {
+      "first": 0,
+      "pooled": 0,
+      "G4": 0
+     },
+     "flagged": false
+    }
+   }
+  },
+  "first_half": {
+   "second foul, Q1": {
+    "estimate": {
+     "first": 0.3026442384814497,
+     "pooled": 0.16065157873978975,
+     "G4": -0.14199265974165998,
+     "pooled_to_first": 0.5308264896958768
+    },
+    "interval": {
+     "first": [
+      0.27491137008268074,
+      0.33121537845206367
+     ],
+     "pooled": [
+      0.14141391943325074,
+      0.18134480047892407
+     ],
+     "G4": [
+      -0.16317358867946927,
+      -0.12064977795470022
+     ],
+     "pooled_to_first": [
+      0.47655689531514317,
+      0.5895794127284508
+     ]
+    },
+    "undefined": {
+     "first": 2,
+     "pooled": 2,
+     "G4": 2,
+     "pooled_to_first": 2
+    },
+    "sequences": {
+     "threshold": 1423,
+     "comparison": 7831
+    },
+    "level_of_merging": 0,
+    "empty_cell_weight": 0.10119465917076599,
+    "flagged": true
+   },
+   "third foul, Q2": {
+    "estimate": {
+     "first": 0.6122196074628558,
+     "pooled": 0.4478210272599248,
+     "G4": -0.16439858020293094,
+     "pooled_to_first": 0.7314712266661514
+    },
+    "interval": {
+     "first": [
+      0.5849294148866533,
+      0.6402150344215393
+     ],
+     "pooled": [
+      0.41610135117593006,
+      0.479711581353224
+     ],
+     "G4": [
+      -0.18853776272185027,
+      -0.14158648551361747
+     ],
+     "pooled_to_first": [
+      0.6924740085455748,
+      0.7680940833922241
+     ]
+    },
+    "undefined": {
+     "first": 0,
+     "pooled": 0,
+     "G4": 0,
+     "pooled_to_first": 0
+    },
+    "sequences": {
+     "threshold": 1157,
+     "comparison": 6227
+    },
+    "level_of_merging": 0,
+    "empty_cell_weight": 0.2497839239412273,
+    "flagged": true
+   }
+  },
+  "from_point_estimates": {
+   "drift_share": {
+    "0.05": 0.9622284074655946,
+    "0.10": 0.9225202239700819,
+    "0.25": 0.7907575014611768,
+    "0.50": 0.5220848150860803
+   },
+   "hazard_ratio": 0.42419645000164924,
+   "drift_without_selection": 0.857558605576697,
+   "unrecorded_stoppages": {
+    "upper_limit_of_G4": -0.11788998180214293,
+    "difference_within_four_opportunities": 0.32999467744766403
+   }
+  }
+ },
+ "2024-25": {
+  "Q3": {
+   "steps_and_censoring": {
+    "estimate": {
+     "steps.contribution": [
+      -0.1310333488942975,
+      -0.024966418083921017,
+      -0.0017664529188684349
+     ],
+     "steps.first_step_share": 0.8305538979115575,
+     "censoring_range.lower": -0.28993538385631773,
+     "censoring_range.upper": -0.043946860597793846,
+     "censoring_range.observed_opportunities": 0.2162419041858652
+    },
+    "interval": {
+     "steps.contribution": [
+      [
+       -0.15741615824762414,
+       -0.10364041821446308
+      ],
+      [
+       -0.046728446789123856,
+       -0.006478392772215364
+      ],
+      [
+       -0.015978832565931505,
+       0.008256554777519099
+      ]
+     ],
+     "steps.first_step_share": [
+      0.6943768620405191,
+      0.9169674941332598
+     ],
+     "censoring_range.lower": [
+      -0.3094444881012214,
+      -0.2702702880410545
+     ],
+     "censoring_range.upper": [
+      -0.06395888240174741,
+      -0.022646269366599775
+     ],
+     "censoring_range.observed_opportunities": [
+      0.19584771585218028,
+      0.2405275115890495
+     ]
+    }
+   },
+   "resampling": {
+    "player": {
+     "clusters": 523,
+     "interval": {
+      "G4": [
+       -0.18611564980042064,
+       -0.13219856439339492
+      ],
+      "B_threshold": [
+       -0.1754700439254156,
+       -0.12296411707463732
+      ]
+     },
+     "undefined": {
+      "G4": 0,
+      "B_threshold": 0
+     }
+    },
+    "team_season": {
+     "clusters": 30,
+     "interval": {
+      "G4": [
+       -0.19027008426257697,
+       -0.13198323637866102
+      ],
+      "B_threshold": [
+       -0.18254340336225774,
+       -0.11747348754670024
+      ]
+     },
+     "undefined": {
+      "G4": 0,
+      "B_threshold": 0
+     }
+    }
+   },
+   "without_large_errors": {
+    "estimate": {
+     "first": 0.34743530116633226,
+     "pooled": 0.1891238375520768,
+     "G4": -0.15831146361425547,
+     "pooled_to_first": 0.5443426068600181
+    },
+    "interval": {
+     "first": [
+      0.3167790850833706,
+      0.37788920448977376
+     ],
+     "pooled": [
+      0.16324874806759673,
+      0.2103440600304821
+     ],
+     "G4": [
+      -0.1852098523786518,
+      -0.13667192311085588
+     ],
+     "pooled_to_first": [
+      0.4867468885934354,
+      0.5903064893334907
+     ]
+    },
+    "undefined": {
+     "first": 0,
+     "pooled": 0,
+     "G4": 0,
+     "pooled_to_first": 0
+    },
+    "sequences": {
+     "threshold": 1110,
+     "comparison": 7268
+    },
+    "level_of_merging": 0,
+    "empty_cell_weight": 0.06576576576576576,
+    "flagged": false
+   },
+   "by_foul_number": {
+    "4 v. 2": {
+     "estimate": {
+      "first": 0.35253401292284114,
+      "pooled": 0.19015978601675104,
+      "G4": -0.1623742269060901,
+      "pooled_to_first": 0.5394083380498413
+     },
+     "interval": {
+      "first": [
+       0.32168478848185134,
+       0.383584070239169
+      ],
+      "pooled": [
+       0.16585697802199104,
+       0.21298435897302373
+      ],
+      "G4": [
+       -0.18709592346358522,
+       -0.14068586594506144
+      ],
+      "pooled_to_first": [
+       0.4839911610116066,
+       0.5855438421758385
+      ]
+     },
+     "undefined": {
+      "first": 0,
+      "pooled": 0,
+      "G4": 0,
+      "pooled_to_first": 0
+     },
+     "sequences": {
+      "threshold": 1118,
+      "comparison": 4468
+     },
+     "level_of_merging": 0,
+     "empty_cell_weight": 0.06529516994633273,
+     "flagged": false
+    },
+    "4 v. 3": {
+     "estimate": {
+      "first": 0.3400391681211671,
+      "pooled": 0.18716188221042646,
+      "G4": -0.15287728591074062,
+      "pooled_to_first": 0.5504127164072303
+     },
+     "interval": {
+      "first": [
+       0.30814231193250463,
+       0.37165118991362245
+      ],
+      "pooled": [
+       0.1616721396153541,
+       0.2088876379153158
+      ],
+      "G4": [
+       -0.1815088242711953,
+       -0.13121998888668637
+      ],
+      "pooled_to_first": [
+       0.488553421442255,
+       0.5948787231352778
+      ]
+     },
+     "undefined": {
+      "first": 1,
+      "pooled": 1,
+      "G4": 1,
+      "pooled_to_first": 1
+     },
+     "sequences": {
+      "threshold": 1118,
+      "comparison": 2860
+     },
+     "level_of_merging": 0,
+     "empty_cell_weight": 0.06529516994633273,
+     "flagged": false
+    }
+   },
+   "by_starting_status": {
+    "starters": {
+     "estimate": {
+      "first": 0.427629143828373,
+      "pooled": 0.2640635829650765,
+      "G4": -0.16356556086329654,
+      "pooled_to_first": 0.6175060488184528
+     },
+     "interval": {
+      "first": [
+       0.39399801244473015,
+       0.4629524675342093
+      ],
+      "pooled": [
+       0.23207895353916266,
+       0.2939784351691619
+      ],
+      "G4": [
+       -0.1914966324726699,
+       -0.13943970459635616
+      ],
+      "pooled_to_first": [
+       0.5602958575632633,
+       0.6666961444382814
+      ]
+     },
+     "undefined": {
+      "first": 0,
+      "pooled": 0,
+      "G4": 0,
+      "pooled_to_first": 0
+     },
+     "sequences": {
+      "threshold": 810,
+      "comparison": 4885
+     },
+     "level_of_merging": 0,
+     "empty_cell_weight": 0.09012345679012346,
+     "flagged": false
+    },
+    "non_starters": {
+     "estimate": {
+      "first": 0.13606790559454007,
+      "pooled": 0.07570856684926242,
+      "G4": -0.06035933874527765,
+      "pooled_to_first": 0.5564028234171654
+     },
+     "interval": {
+      "first": [
+       0.09415270641215233,
+       0.18294466041878887
+      ],
+      "pooled": [
+       0.040375851579058514,
+       0.10186947607370882
+      ],
+      "G4": [
+       -0.105197874178134,
+       -0.02432644950023849
+      ],
+      "pooled_to_first": [
+       0.3282218378643956,
+       0.7719535227953703
+      ]
+     },
+     "undefined": {
+      "first": 0,
+      "pooled": 0,
+      "G4": 0,
+      "pooled_to_first": 0
+     },
+     "sequences": {
+      "threshold": 308,
+      "comparison": 2443
+     },
+     "level_of_merging": 0,
+     "empty_cell_weight": 0.0,
+     "flagged": false
+    },
+    "difference": {
+     "estimate": {
+      "first": 0.29156123823383295,
+      "pooled": 0.18835501611581407,
+      "G4": -0.10320622211801889
+     },
+     "interval": {
+      "first": [
+       0.23720190182857076,
+       0.3447364543274767
+      ],
+      "pooled": [
+       0.14599006567899245,
+       0.2327649659510176
+      ],
+      "G4": [
+       -0.15191342128618399,
+       -0.05370420414028156
+      ]
+     },
+     "undefined": {
+      "first": 0,
+      "pooled": 0,
+      "G4": 0
+     },
+     "flagged": false
+    }
+   }
+  },
+  "Q4OT": {
+   "steps_and_censoring": {
+    "estimate": {
+     "steps.contribution": [
+      -0.0011757088571726377,
+      0.003723168589343687,
+      -0.002624638421798846
+     ],
+     "steps.first_step_share": 15.233594439639079,
+     "censoring_range.lower": -0.10392366115375244,
+     "censoring_range.upper": 0.10095449793555188,
+     "censoring_range.observed_opportunities": 0.009193661661713343
+    },
+    "interval": {
+     "steps.contribution": [
+      [
+       -0.015687662946518525,
+       0.014221535549415305
+      ],
+      [
+       -0.007035776249198479,
+       0.014337172975313915
+      ],
+      [
+       -0.008544530666147257,
+       0.0027855084898670145
+      ]
+     ],
+     "steps.first_step_share": [
+      -11.077265182268556,
+      11.155717386878228
+     ],
+     "censoring_range.lower": [
+      -0.11725363161528266,
+      -0.09103388345908185
+     ],
+     "censoring_range.upper": [
+      0.08722320766453871,
+      0.11384660072836292
+     ],
+     "censoring_range.observed_opportunities": [
+      0.0013773680087073303,
+      0.017278404068837027
+     ]
+    }
+   },
+   "resampling": {
+    "player": {
+     "clusters": 523,
+     "interval": {
+      "G4": [
+       -0.012269722227157873,
+       0.012905774592884276
+      ],
+      "B_threshold": [
+       -0.0014520021042186406,
+       0.019698041601688306
+      ]
+     },
+     "undefined": {
+      "G4": 0,
+      "B_threshold": 0
+     }
+    },
+    "team_season": {
+     "clusters": 30,
+     "interval": {
+      "G4": [
+       -0.012597104686128126,
+       0.013708928678520863
+      ],
+      "B_threshold": [
+       -0.003676092548765019,
+       0.021688447861668268
+      ]
+     },
+     "undefined": {
+      "G4": 0,
+      "B_threshold": 0
+     }
+    }
+   },
+   "without_large_errors": {
+    "estimate": {
+     "first": 0.008102596189158984,
+     "pooled": 0.00846999744629022,
+     "G4": 0.0003674012571312363,
+     "pooled_to_first": null
+    },
+    "interval": {
+     "first": [
+      -0.007509017662374618,
+      0.02347861603172701
+     ],
+     "pooled": [
+      -2.0961771707924966e-06,
+      0.018098181671166783
+     ],
+     "G4": [
+      -0.012416137943656664,
+      0.013164320782759881
+     ],
+     "pooled_to_first": null
+    },
+    "undefined": {
+     "first": 0,
+     "pooled": 0,
+     "G4": 0,
+     "pooled_to_first": 0
+    },
+    "sequences": {
+     "threshold": 2207,
+     "comparison": 6748
+    },
+    "level_of_merging": 0,
+    "empty_cell_weight": 0.012233801540552787,
+    "flagged": false
+   },
+   "by_foul_number": {
+    "4 v. 2": {
+     "estimate": {
+      "first": 0.013388382404887822,
+      "pooled": 0.009704177279145174,
+      "G4": -0.0036842051257426484,
+      "pooled_to_first": null
+     },
+     "interval": {
+      "first": [
+       -0.0034440887594805844,
+       0.028530707831564882
+      ],
+      "pooled": [
+       0.0007989713158840291,
+       0.019503692094533186
+      ],
+      "G4": [
+       -0.018068656915943997,
+       0.01069931652013261
+      ],
+      "pooled_to_first": null
+     },
+     "undefined": {
+      "first": 0,
+      "pooled": 0,
+      "G4": 0,
+      "pooled_to_first": 0
+     },
+     "sequences": {
+      "threshold": 2229,
+      "comparison": 3523
+     },
+     "level_of_merging": 0,
+     "empty_cell_weight": 0.012113055181695828,
+     "flagged": false
+    },
+    "4 v. 3": {
+     "estimate": {
+      "first": 0.004334728377117014,
+      "pooled": 0.00884097516510167,
+      "G4": 0.004506246787984655,
+      "pooled_to_first": null
+     },
+     "interval": {
+      "first": [
+       -0.011856916217169628,
+       0.020288712989009916
+      ],
+      "pooled": [
+       0.00014117170385049147,
+       0.018954927276073178
+      ],
+      "G4": [
+       -0.010494275839373601,
+       0.01901220045555553
+      ],
+      "pooled_to_first": null
+     },
+     "undefined": {
+      "first": 0,
+      "pooled": 0,
+      "G4": 0,
+      "pooled_to_first": 0
+     },
+     "sequences": {
+      "threshold": 2229,
+      "comparison": 3280
+     },
+     "level_of_merging": 0,
+     "empty_cell_weight": 0.020188425302826378,
+     "flagged": false
+    }
+   },
+   "by_starting_status": {
+    "starters": {
+     "estimate": {
+      "first": 0.0020076838971904154,
+      "pooled": 0.008190345417288317,
+      "G4": 0.006182661520097901,
+      "pooled_to_first": null
+     },
+     "interval": {
+      "first": [
+       -0.01345599862372761,
+       0.017043290736892393
+      ],
+      "pooled": [
+       -0.0016567281460310667,
+       0.01768610625313055
+      ],
+      "G4": [
+       -0.008022491072365549,
+       0.019860521797380768
+      ],
+      "pooled_to_first": null
+     },
+     "undefined": {
+      "first": 0,
+      "pooled": 0,
+      "G4": 0,
+      "pooled_to_first": 0
+     },
+     "sequences": {
+      "threshold": 1497,
+      "comparison": 3684
+     },
+     "level_of_merging": 0,
+     "empty_cell_weight": 0.018036072144288578,
+     "flagged": false
+    },
+    "non_starters": {
+     "estimate": {
+      "first": 0.02445429290917711,
+      "pooled": 0.012246980337620367,
+      "G4": -0.012207312571556744,
+      "pooled_to_first": null
+     },
+     "interval": {
+      "first": [
+       -0.0017175873652064508,
+       0.052073077256766895
+      ],
+      "pooled": [
+       -0.004464861982907894,
+       0.029100623692994078
+      ],
+      "G4": [
+       -0.03800557733475791,
+       0.012569862020728828
+      ],
+      "pooled_to_first": null
+     },
+     "undefined": {
+      "first": 0,
+      "pooled": 0,
+      "G4": 0,
+      "pooled_to_first": 0
+     },
+     "sequences": {
+      "threshold": 732,
+      "comparison": 3119
+     },
+     "level_of_merging": 0,
+     "empty_cell_weight": 0.01366120218579235,
+     "flagged": false
+    },
+    "difference": {
+     "estimate": {
+      "first": -0.022446609011986696,
+      "pooled": -0.00405663492033205,
+      "G4": 0.018389974091654646
+     },
+     "interval": {
+      "first": [
+       -0.0517185843609205,
+       0.005192530344182382
+      ],
+      "pooled": [
+       -0.024426069730473232,
+       0.015282286333287865
+      ],
+      "G4": [
+       -0.00834822423715908,
+       0.04481336014558547
+      ]
+     },
+     "undefined": {
+      "first": 0,
+      "pooled": 0,
+      "G4": 0
+     },
+     "flagged": false
+    }
+   }
+  },
+  "first_half": {
+   "second foul, Q1": {
+    "estimate": {
+     "first": 0.2774032250881385,
+     "pooled": 0.14780256795014968,
+     "G4": -0.12960065713798885,
+     "pooled_to_first": 0.532807676995063
+    },
+    "interval": {
+     "first": [
+      0.25165976722156574,
+      0.30441269729191156
+     ],
+     "pooled": [
+      0.1289001646741216,
+      0.16741085975646824
+     ],
+     "G4": [
+      -0.15235006654527802,
+      -0.10907865858923606
+     ],
+     "pooled_to_first": [
+      0.47229974964080673,
+      0.5910106940087729
+     ]
+    },
+    "undefined": {
+     "first": 16,
+     "pooled": 16,
+     "G4": 16,
+     "pooled_to_first": 16
+    },
+    "sequences": {
+     "threshold": 1354,
+     "comparison": 7845
+    },
+    "level_of_merging": 0,
+    "empty_cell_weight": 0.03914327917282127,
+    "flagged": false
+   },
+   "third foul, Q2": {
+    "estimate": {
+     "first": 0.5457490942952337,
+     "pooled": 0.3854263955702755,
+     "G4": -0.16032269872495813,
+     "pooled_to_first": 0.7062336879697533
+    },
+    "interval": {
+     "first": [
+      0.5164960168075977,
+      0.5764859435835518
+     ],
+     "pooled": [
+      0.35292293039232914,
+      0.41356320421730924
+     ],
+     "G4": [
+      -0.19000148178847098,
+      -0.13963623186759275
+     ],
+     "pooled_to_first": [
+      0.6572466158678333,
+      0.7394032295990484
+     ]
+    },
+    "undefined": {
+     "first": 0,
+     "pooled": 0,
+     "G4": 0,
+     "pooled_to_first": 0
+    },
+    "sequences": {
+     "threshold": 1162,
+     "comparison": 6264
+    },
+    "level_of_merging": 0,
+    "empty_cell_weight": 0.1514629948364888,
+    "flagged": true
+   }
+  },
+  "from_point_estimates": {
+   "drift_share": {
+    "0.05": 0.9503336345346772,
+    "0.10": 0.898120820058935,
+    "0.25": 0.7248642774635381,
+    "0.50": 0.3715830166879746
+   },
+   "hazard_ratio": 0.49205086554869193,
+   "drift_without_selection": 0.7091731825721479,
+   "unrecorded_stoppages": {
+    "upper_limit_of_G4": -0.07892272771855482,
+    "difference_within_four_opportunities": 0.3352492534239896
+   }
+  }
+ }
+}

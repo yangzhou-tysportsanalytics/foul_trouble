@@ -1,0 +1,45 @@
+{
+ "2022-23": {
+  "games": 1230,
+  "records": 676859,
+  "opportunity_times": 67720,
+  "share_of_opportunity_times_without_stoppage": 0.08208800945067929,
+  "median_seconds_between_opportunities": {
+   "Q3": 38.0,
+   "Q4OT": 33.0
+  }
+ },
+ "2023-24": {
+  "games": 1230,
+  "records": 649635,
+  "opportunity_times": 64993,
+  "share_of_opportunity_times_without_stoppage": 0.08477836074654188,
+  "median_seconds_between_opportunities": {
+   "Q3": 39.0,
+   "Q4OT": 35.0
+  }
+ },
+ "2024-25": {
+  "games": 1230,
+  "records": 649949,
+  "opportunity_times": 65023,
+  "share_of_opportunity_times_without_stoppage": 0.09319779155068209,
+  "median_seconds_between_opportunities": {
+   "Q3": 39.0,
+   "Q4OT": 35.0
+  }
+ },
+ "substitutions": {
+  "records": 173274,
+  "share_by_opportunity_type": {
+   "free throw": 0.37383565912947125,
+   "timeout": 0.2643097060147512,
+   "foul": 0.1905767743573762,
+   "turnover": 0.06590717591791036,
+   "missed shot or rebound": 0.05588259057908284,
+   "substitution only": 0.040958251093643594,
+   "other stoppage": 0.008529842907764582
+  },
+  "share_without_stoppage": 0.16274801759063684
+ }
+}

@@ -1,0 +1,348 @@
+{
+ "delta": 0.1,
+ "kappa": 0.0,
+ "slack": [
+  2.0810129112081484,
+  1.0591267444986912
+ ],
+ "range_of_best_fit": [
+  -0.0025312314097072908,
+  0.004397700294087453
+ ],
+ "largest_contrast": 0.9824195170102554,
+ "accepted_interval": null,
+ "tests": {
+  "-1.000000": {
+   "statistic": null,
+   "critical_value": null,
+   "rejected": true,
+   "outside_the_grid": true
+  },
+  "-0.500000": {
+   "statistic": 15.595480389130508,
+   "critical_value": 1.6964021023613558,
+   "rejected": true
+  },
+  "-0.450000": {
+   "statistic": 13.981928918106346,
+   "critical_value": 1.7486371914614316,
+   "rejected": true
+  },
+  "-0.400000": {
+   "statistic": 12.392469413934212,
+   "critical_value": 1.3838843197028448,
+   "rejected": true
+  },
+  "-0.350000": {
+   "statistic": 10.854689448392373,
+   "critical_value": 1.2811425932316822,
+   "rejected": true
+  },
+  "-0.300000": {
+   "statistic": 9.32534415441828,
+   "critical_value": 0.9073825655963351,
+   "rejected": true
+  },
+  "-0.250000": {
+   "statistic": 7.803603765704885,
+   "critical_value": 0.8908783694204946,
+   "rejected": true
+  },
+  "-0.200000": {
+   "statistic": 6.295990214130191,
+   "critical_value": 0.8154473513325509,
+   "rejected": true
+  },
+  "-0.150000": {
+   "statistic": 4.808530303412227,
+   "critical_value": 0.8415981434825341,
+   "rejected": true
+  },
+  "-0.102531": {
+   "statistic": 3.4360605395204056,
+   "critical_value": 0.7167154458617367,
+   "rejected": true
+  },
+  "-0.100000": {
+   "statistic": 3.363526526690182,
+   "critical_value": 0.7822651454211055,
+   "rejected": true
+  },
+  "-0.097531": {
+   "statistic": 3.2927693249210033,
+   "critical_value": 0.8604524205544768,
+   "rejected": true
+  },
+  "-0.092531": {
+   "statistic": 3.1495719650739926,
+   "critical_value": 0.8077047495028618,
+   "rejected": true
+  },
+  "-0.087531": {
+   "statistic": 3.0064081704677292,
+   "critical_value": 0.677387098636583,
+   "rejected": true
+  },
+  "-0.082531": {
+   "statistic": 2.8632443758614765,
+   "critical_value": 0.7298604640490369,
+   "rejected": true
+  },
+  "-0.077531": {
+   "statistic": 2.72008058125523,
+   "critical_value": 0.8020605432394757,
+   "rejected": true
+  },
+  "-0.072531": {
+   "statistic": 2.5769167866489715,
+   "critical_value": 0.6603753693727795,
+   "rejected": true
+  },
+  "-0.067531": {
+   "statistic": 2.4337529920427103,
+   "critical_value": 0.7572470343215797,
+   "rejected": true
+  },
+  "-0.062531": {
+   "statistic": 2.2905891974364816,
+   "critical_value": 0.811347108800964,
+   "rejected": true
+  },
+  "-0.057531": {
+   "statistic": 2.1474254028302133,
+   "critical_value": 0.7713631371396957,
+   "rejected": true
+  },
+  "-0.052531": {
+   "statistic": 2.0096684341940936,
+   "critical_value": 0.6958054134532468,
+   "rejected": true
+  },
+  "-0.050000": {
+   "statistic": 1.9845584242161667,
+   "critical_value": 0.7074160604582173,
+   "rejected": true
+  },
+  "-0.047531": {
+   "statistic": 1.968017309401876,
+   "critical_value": 0.7209684879856152,
+   "rejected": true
+  },
+  "-0.042531": {
+   "statistic": 1.9468722054189822,
+   "critical_value": 0.8071317465992749,
+   "rejected": true
+  },
+  "-0.037531": {
+   "statistic": 1.9468722054190626,
+   "critical_value": 0.8028733088841535,
+   "rejected": true
+  },
+  "-0.032531": {
+   "statistic": 1.9468722054190488,
+   "critical_value": 0.6754139039328303,
+   "rejected": true
+  },
+  "-0.027531": {
+   "statistic": 1.9468722054190986,
+   "critical_value": 0.7662178266363865,
+   "rejected": true
+  },
+  "-0.022531": {
+   "statistic": 1.9468722054190772,
+   "critical_value": 0.7107000918508247,
+   "rejected": true
+  },
+  "-0.017531": {
+   "statistic": 1.9468722054190772,
+   "critical_value": 0.7599523011579696,
+   "rejected": true
+  },
+  "-0.012531": {
+   "statistic": 1.9468722054190772,
+   "critical_value": 0.7382460609231938,
+   "rejected": true
+  },
+  "-0.007531": {
+   "statistic": 1.9468722054190541,
+   "critical_value": 0.8445583751825447,
+   "rejected": true
+  },
+  "-0.002531": {
+   "statistic": 1.9468722054190772,
+   "critical_value": 0.843514133482315,
+   "rejected": true
+  },
+  "+0.000000": {
+   "statistic": 1.9468722054190515,
+   "critical_value": 0.843514133480398,
+   "rejected": true
+  },
+  "+0.000933": {
+   "statistic": 1.9468722054190506,
+   "critical_value": 0.8068351327892447,
+   "rejected": true
+  },
+  "+0.002469": {
+   "statistic": 1.9468722054190901,
+   "critical_value": 0.8479345895543737,
+   "rejected": true
+  },
+  "+0.007469": {
+   "statistic": 1.9468722054191656,
+   "critical_value": 0.8435141334823182,
+   "rejected": true
+  },
+  "+0.012469": {
+   "statistic": 1.9468722054191656,
+   "critical_value": 0.8425959021452607,
+   "rejected": true
+  },
+  "+0.017469": {
+   "statistic": 1.9468722054191026,
+   "critical_value": 0.8424639882955359,
+   "rejected": true
+  },
+  "+0.022469": {
+   "statistic": 1.9468722054190981,
+   "critical_value": 0.8440808329493387,
+   "rejected": true
+  },
+  "+0.027469": {
+   "statistic": 1.9468722054190981,
+   "critical_value": 0.8353439896512214,
+   "rejected": true
+  },
+  "+0.032469": {
+   "statistic": 1.9468722054190981,
+   "critical_value": 0.8395616528795913,
+   "rejected": true
+  },
+  "+0.037469": {
+   "statistic": 1.9468722054191665,
+   "critical_value": 0.8373626274934854,
+   "rejected": true
+  },
+  "+0.042469": {
+   "statistic": 1.9468722054191328,
+   "critical_value": 0.7868158023217836,
+   "rejected": true
+  },
+  "+0.047469": {
+   "statistic": 1.9643424939635996,
+   "critical_value": 0.7944312839839657,
+   "rejected": true
+  },
+  "+0.050000": {
+   "statistic": 1.9762464890249936,
+   "critical_value": 0.7905609945745916,
+   "rejected": true
+  },
+  "+0.052469": {
+   "statistic": 2.0143714523756833,
+   "critical_value": 0.7659938727019223,
+   "rejected": true
+  },
+  "+0.057469": {
+   "statistic": 2.119104386469928,
+   "critical_value": 0.789735331098482,
+   "rejected": true
+  },
+  "+0.062469": {
+   "statistic": 2.2275395849770927,
+   "critical_value": 0.8057863647065271,
+   "rejected": true
+  },
+  "+0.067469": {
+   "statistic": 2.3391415383159115,
+   "critical_value": 0.7838772990077263,
+   "rejected": true
+  },
+  "+0.072469": {
+   "statistic": 2.4800516720515806,
+   "critical_value": 0.7962868663907232,
+   "rejected": true
+  },
+  "+0.077469": {
+   "statistic": 2.6223967347470687,
+   "critical_value": 0.8237354543585536,
+   "rejected": true
+  },
+  "+0.082469": {
+   "statistic": 2.766131652579253,
+   "critical_value": 0.8183894831634531,
+   "rejected": true
+  },
+  "+0.087469": {
+   "statistic": 2.9098665704114377,
+   "critical_value": 0.8175580102949457,
+   "rejected": true
+  },
+  "+0.092469": {
+   "statistic": 3.0537882377141776,
+   "critical_value": 0.825528514741269,
+   "rejected": true
+  },
+  "+0.097469": {
+   "statistic": 3.1983320240348063,
+   "critical_value": 0.7286522438191226,
+   "rejected": true
+  },
+  "+0.100000": {
+   "statistic": 3.2716792307759643,
+   "critical_value": 0.7649207242859436,
+   "rejected": true
+  },
+  "+0.102469": {
+   "statistic": 3.3432297062575596,
+   "critical_value": 0.7534065115954534,
+   "rejected": true
+  },
+  "+0.150000": {
+   "statistic": 4.7431187561097845,
+   "critical_value": 0.7929925789783543,
+   "rejected": true
+  },
+  "+0.200000": {
+   "statistic": 6.24321008465777,
+   "critical_value": 0.7992353415788492,
+   "rejected": true
+  },
+  "+0.250000": {
+   "statistic": 7.748669015866921,
+   "critical_value": 0.8200070253526298,
+   "rejected": true
+  },
+  "+0.300000": {
+   "statistic": 9.265384957719196,
+   "critical_value": 0.8195272244956344,
+   "rejected": true
+  },
+  "+0.350000": {
+   "statistic": 10.788183959975955,
+   "critical_value": 1.0226939700099735,
+   "rejected": true
+  },
+  "+0.400000": {
+   "statistic": 12.328711559203915,
+   "critical_value": 1.040139682445082,
+   "rejected": true
+  },
+  "+0.450000": {
+   "statistic": 13.928953798801928,
+   "critical_value": 1.6149369678515035,
+   "rejected": true
+  },
+  "+0.500000": {
+   "statistic": 15.53980889059773,
+   "critical_value": 1.8144356944724103,
+   "rejected": true
+  },
+  "+1.000000": {
+   "statistic": null,
+   "critical_value": null,
+   "rejected": true,
+   "outside_the_grid": true
+  }
+ }
+}

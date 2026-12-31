@@ -1,0 +1,590 @@
+{
+ "2022-23": {
+  "landmarks": 48825,
+  "excluded_at_a_period_start": {
+   "1": 0,
+   "2": 0,
+   "3": 0,
+   "4": 0,
+   "5": 0
+  },
+  "landmarks_not_at_the_foul_itself": 15,
+  "60 seconds": {
+   "Q3": {
+    "fourth_fouls": 1194,
+    "level_of_merging": 0,
+    "estimate": {
+     "after_fourth_foul": 0.5996649916247906,
+     "comparison_raw": 0.1371299050857062,
+     "comparison_adjusted": 0.1606263289528994,
+     "difference_raw": 0.4625350865390844,
+     "difference_adjusted": 0.4390386626718912
+    },
+    "interval": {
+     "after_fourth_foul": [
+      0.5698762487991977,
+      0.6264682017830342
+     ],
+     "comparison_raw": [
+      0.1297692040518094,
+      0.14532827799263412
+     ],
+     "comparison_adjusted": [
+      0.14912367382279887,
+      0.17374388825853587
+     ],
+     "difference_raw": [
+      0.43263927656780976,
+      0.48978197429103976
+     ],
+     "difference_adjusted": [
+      0.4104680590569028,
+      0.46599427923435277
+     ]
+    },
+    "undefined": {
+     "after_fourth_foul": 0,
+     "comparison_raw": 0,
+     "comparison_adjusted": 0,
+     "difference_raw": 0,
+     "difference_adjusted": 0
+    }
+   },
+   "Q4OT": {
+    "fourth_fouls": 2151,
+    "level_of_merging": 0,
+    "estimate": {
+     "after_fourth_foul": 0.1799163179916318,
+     "comparison_raw": 0.15887555274794693,
+     "comparison_adjusted": 0.14510597584498525,
+     "difference_raw": 0.021040765243684867,
+     "difference_adjusted": 0.03481034214664655
+    },
+    "interval": {
+     "after_fourth_foul": [
+      0.16317292492662444,
+      0.19607749948530717
+     ],
+     "comparison_raw": [
+      0.1498670826598188,
+      0.1680668243368043
+     ],
+     "comparison_adjusted": [
+      0.1354775514766805,
+      0.15494356071677703
+     ],
+     "difference_raw": [
+      0.0023229583191108445,
+      0.03850564788073383
+     ],
+     "difference_adjusted": [
+      0.017059326700140272,
+      0.05193393611195272
+     ]
+    },
+    "undefined": {
+     "after_fourth_foul": 0,
+     "comparison_raw": 0,
+     "comparison_adjusted": 0,
+     "difference_raw": 0,
+     "difference_adjusted": 0
+    }
+   },
+   "Q3 minus Q4OT, adjusted": {
+    "estimate": 0.4042283205252446,
+    "interval": [
+     0.37081811731698194,
+     0.43802409808037257
+    ],
+    "undefined": 0
+   }
+  },
+  "120 seconds": {
+   "Q3": {
+    "fourth_fouls": 1065,
+    "level_of_merging": 0,
+    "estimate": {
+     "after_fourth_foul": 0.7070422535211267,
+     "comparison_raw": 0.24527122088478975,
+     "comparison_adjusted": 0.28419875845006104,
+     "difference_raw": 0.46177103263633695,
+     "difference_adjusted": 0.42284349507106567
+    },
+    "interval": {
+     "after_fourth_foul": [
+      0.6787070483030558,
+      0.7324635125109303
+     ],
+     "comparison_raw": [
+      0.23466316680551763,
+      0.2552280849045181
+     ],
+     "comparison_adjusted": [
+      0.2691239270172411,
+      0.30122633616820693
+     ],
+     "difference_raw": [
+      0.4324585626586409,
+      0.48920887275903563
+     ],
+     "difference_adjusted": [
+      0.3947585800825076,
+      0.4492612011382636
+     ]
+    },
+    "undefined": {
+     "after_fourth_foul": 0,
+     "comparison_raw": 0,
+     "comparison_adjusted": 1,
+     "difference_raw": 0,
+     "difference_adjusted": 1
+    }
+   },
+   "Q4OT": {
+    "fourth_fouls": 1906,
+    "level_of_merging": 0,
+    "estimate": {
+     "after_fourth_foul": 0.291710388247639,
+     "comparison_raw": 0.27953641238540045,
+     "comparison_adjusted": 0.25513559268615593,
+     "difference_raw": 0.012173975862238562,
+     "difference_adjusted": 0.036574795561483076
+    },
+    "interval": {
+     "after_fourth_foul": [
+      0.27105671534977444,
+      0.31109235857696965
+     ],
+     "comparison_raw": [
+      0.26754384010564564,
+      0.291315191675871
+     ],
+     "comparison_adjusted": [
+      0.2423882030624667,
+      0.2678231151859015
+     ],
+     "difference_raw": [
+      -0.012365002414745217,
+      0.03424735669260446
+     ],
+     "difference_adjusted": [
+      0.01374646112587262,
+      0.058615439337372656
+     ]
+    },
+    "undefined": {
+     "after_fourth_foul": 0,
+     "comparison_raw": 0,
+     "comparison_adjusted": 0,
+     "difference_raw": 0,
+     "difference_adjusted": 0
+    }
+   },
+   "Q3 minus Q4OT, adjusted": {
+    "estimate": 0.3862686995095826,
+    "interval": [
+     0.35151992235324675,
+     0.41966373599468004
+    ],
+    "undefined": 1
+   }
+  },
+  "off_court_by_the_end_of_Q3": {
+   "2": 0.7561565523306948,
+   "3": 0.7996918335901386,
+   "4": 0.8785607196401799
+  }
+ },
+ "2023-24": {
+  "landmarks": 45793,
+  "excluded_at_a_period_start": {
+   "1": 0,
+   "2": 1,
+   "3": 0,
+   "4": 0,
+   "5": 1
+  },
+  "landmarks_not_at_the_foul_itself": 9,
+  "60 seconds": {
+   "Q3": {
+    "fourth_fouls": 1074,
+    "level_of_merging": 0,
+    "estimate": {
+     "after_fourth_foul": 0.6219739292364991,
+     "comparison_raw": 0.13888052964188985,
+     "comparison_adjusted": 0.17335843906455425,
+     "difference_raw": 0.48309339959460923,
+     "difference_adjusted": 0.4486154901719448
+    },
+    "interval": {
+     "after_fourth_foul": [
+      0.5921042604088548,
+      0.6510909693297993
+     ],
+     "comparison_raw": [
+      0.13056767820957318,
+      0.14818740580604484
+     ],
+     "comparison_adjusted": [
+      0.16153976565221567,
+      0.18646391587295144
+     ],
+     "difference_raw": [
+      0.45264779006773376,
+      0.5125589773310998
+     ],
+     "difference_adjusted": [
+      0.41894430403137506,
+      0.47797903336939834
+     ]
+    },
+    "undefined": {
+     "after_fourth_foul": 0,
+     "comparison_raw": 0,
+     "comparison_adjusted": 0,
+     "difference_raw": 0,
+     "difference_adjusted": 0
+    }
+   },
+   "Q4OT": {
+    "fourth_fouls": 1883,
+    "level_of_merging": 0,
+    "estimate": {
+     "after_fourth_foul": 0.17843866171003717,
+     "comparison_raw": 0.1618487394957983,
+     "comparison_adjusted": 0.15146145927368265,
+     "difference_raw": 0.016589922214238856,
+     "difference_adjusted": 0.026977202436354514
+    },
+    "interval": {
+     "after_fourth_foul": [
+      0.16297216346630533,
+      0.19722639538130363
+     ],
+     "comparison_raw": [
+      0.15255569542475245,
+      0.1712155555532325
+     ],
+     "comparison_adjusted": [
+      0.14083195003432397,
+      0.16252441440996035
+     ],
+     "difference_raw": [
+      -0.0017067169043658403,
+      0.03727487214826982
+     ],
+     "difference_adjusted": [
+      0.009314819094613127,
+      0.04829787203706468
+     ]
+    },
+    "undefined": {
+     "after_fourth_foul": 0,
+     "comparison_raw": 0,
+     "comparison_adjusted": 0,
+     "difference_raw": 0,
+     "difference_adjusted": 0
+    }
+   },
+   "Q3 minus Q4OT, adjusted": {
+    "estimate": 0.4216382877355903,
+    "interval": [
+     0.3852681654404492,
+     0.455686325329725
+    ],
+    "undefined": 0
+   }
+  },
+  "120 seconds": {
+   "Q3": {
+    "fourth_fouls": 948,
+    "level_of_merging": 0,
+    "estimate": {
+     "after_fourth_foul": 0.7383966244725738,
+     "comparison_raw": 0.25760345687219544,
+     "comparison_adjusted": 0.3115783670247432,
+     "difference_raw": 0.4807931676003784,
+     "difference_adjusted": 0.42681825744783064
+    },
+    "interval": {
+     "after_fourth_foul": [
+      0.7073120442544631,
+      0.7672501570758029
+     ],
+     "comparison_raw": [
+      0.24646065289050204,
+      0.2684208654127061
+     ],
+     "comparison_adjusted": [
+      0.29538002030423266,
+      0.3283308340492967
+     ],
+     "difference_raw": [
+      0.44995885817702125,
+      0.5092026967218918
+     ],
+     "difference_adjusted": [
+      0.3965109913497391,
+      0.4569552743170155
+     ]
+    },
+    "undefined": {
+     "after_fourth_foul": 0,
+     "comparison_raw": 0,
+     "comparison_adjusted": 22,
+     "difference_raw": 0,
+     "difference_adjusted": 22
+    }
+   },
+   "Q4OT": {
+    "fourth_fouls": 1658,
+    "level_of_merging": 0,
+    "estimate": {
+     "after_fourth_foul": 0.29674306393244876,
+     "comparison_raw": 0.27780852241283893,
+     "comparison_adjusted": 0.2564541611124451,
+     "difference_raw": 0.018934541519609827,
+     "difference_adjusted": 0.040288902820003636
+    },
+    "interval": {
+     "after_fourth_foul": [
+      0.27537083871430623,
+      0.32032459038964617
+     ],
+     "comparison_raw": [
+      0.2661982293032101,
+      0.28918449959469583
+     ],
+     "comparison_adjusted": [
+      0.24255650127617231,
+      0.27109414387095043
+     ],
+     "difference_raw": [
+      -0.005191179978481985,
+      0.04549304893856513
+     ],
+     "difference_adjusted": [
+      0.016608126082787347,
+      0.06470166920691667
+     ]
+    },
+    "undefined": {
+     "after_fourth_foul": 0,
+     "comparison_raw": 0,
+     "comparison_adjusted": 0,
+     "difference_raw": 0,
+     "difference_adjusted": 0
+    }
+   },
+   "Q3 minus Q4OT, adjusted": {
+    "estimate": 0.386529354627827,
+    "interval": [
+     0.3469655110407622,
+     0.42442255489693287
+    ],
+    "undefined": 22
+   }
+  },
+  "off_court_by_the_end_of_Q3": {
+   "2": 0.7619600557361821,
+   "3": 0.8022302394227616,
+   "4": 0.8727885425442291
+  }
+ },
+ "2024-25": {
+  "landmarks": 45487,
+  "excluded_at_a_period_start": {
+   "1": 0,
+   "2": 0,
+   "3": 0,
+   "4": 0,
+   "5": 0
+  },
+  "landmarks_not_at_the_foul_itself": 18,
+  "60 seconds": {
+   "Q3": {
+    "fourth_fouls": 975,
+    "level_of_merging": 0,
+    "estimate": {
+     "after_fourth_foul": 0.5938461538461538,
+     "comparison_raw": 0.15240399153311157,
+     "comparison_adjusted": 0.17151723336613853,
+     "difference_raw": 0.44144216231304223,
+     "difference_adjusted": 0.42232892048001525
+    },
+    "interval": {
+     "after_fourth_foul": [
+      0.562922270833879,
+      0.6242607685005639
+     ],
+     "comparison_raw": [
+      0.14295784873771977,
+      0.16091219379909583
+     ],
+     "comparison_adjusted": [
+      0.1600872803786903,
+      0.18363687944385643
+     ],
+     "difference_raw": [
+      0.4108202722776133,
+      0.47103496977702153
+     ],
+     "difference_adjusted": [
+      0.3914883686958908,
+      0.450641392381612
+     ]
+    },
+    "undefined": {
+     "after_fourth_foul": 0,
+     "comparison_raw": 0,
+     "comparison_adjusted": 0,
+     "difference_raw": 0,
+     "difference_adjusted": 0
+    }
+   },
+   "Q4OT": {
+    "fourth_fouls": 1870,
+    "level_of_merging": 0,
+    "estimate": {
+     "after_fourth_foul": 0.19090909090909092,
+     "comparison_raw": 0.17208672086720866,
+     "comparison_adjusted": 0.16122681831894484,
+     "difference_raw": 0.018822370041882253,
+     "difference_adjusted": 0.02968227259014608
+    },
+    "interval": {
+     "after_fourth_foul": [
+      0.17304968335405876,
+      0.20884508091653803
+     ],
+     "comparison_raw": [
+      0.16293760654728448,
+      0.18142622357253885
+     ],
+     "comparison_adjusted": [
+      0.15046585459098633,
+      0.17181616928583304
+     ],
+     "difference_raw": [
+      -0.0004846745111704714,
+      0.037785032509879156
+     ],
+     "difference_adjusted": [
+      0.010278364892857602,
+      0.049757856870953195
+     ]
+    },
+    "undefined": {
+     "after_fourth_foul": 0,
+     "comparison_raw": 0,
+     "comparison_adjusted": 0,
+     "difference_raw": 0,
+     "difference_adjusted": 0
+    }
+   },
+   "Q3 minus Q4OT, adjusted": {
+    "estimate": 0.39264664788986914,
+    "interval": [
+     0.3555235431701981,
+     0.4286866435111705
+    ],
+    "undefined": 0
+   }
+  },
+  "120 seconds": {
+   "Q3": {
+    "fourth_fouls": 857,
+    "level_of_merging": 0,
+    "estimate": {
+     "after_fourth_foul": 0.7071178529754959,
+     "comparison_raw": 0.2696274118429807,
+     "comparison_adjusted": 0.3123523873792171,
+     "difference_raw": 0.4374904411325152,
+     "difference_adjusted": 0.3947654655962788
+    },
+    "interval": {
+     "after_fourth_foul": [
+      0.6764715707077469,
+      0.739905254412407
+     ],
+     "comparison_raw": [
+      0.2580299474715225,
+      0.2807724802422799
+     ],
+     "comparison_adjusted": [
+      0.2953583326210353,
+      0.3291722231660233
+     ],
+     "difference_raw": [
+      0.4063703657863782,
+      0.47080071753718683
+     ],
+     "difference_adjusted": [
+      0.36461027830350123,
+      0.4267578216708341
+     ]
+    },
+    "undefined": {
+     "after_fourth_foul": 0,
+     "comparison_raw": 0,
+     "comparison_adjusted": 0,
+     "difference_raw": 0,
+     "difference_adjusted": 0
+    }
+   },
+   "Q4OT": {
+    "fourth_fouls": 1658,
+    "level_of_merging": 0,
+    "estimate": {
+     "after_fourth_foul": 0.31845597104945716,
+     "comparison_raw": 0.29157386785449146,
+     "comparison_adjusted": 0.2699368142136414,
+     "difference_raw": 0.0268821031949657,
+     "difference_adjusted": 0.04851915683581576
+    },
+    "interval": {
+     "after_fourth_foul": [
+      0.29644574903234294,
+      0.341096841071242
+     ],
+     "comparison_raw": [
+      0.2797520463586291,
+      0.30389728606893757
+     ],
+     "comparison_adjusted": [
+      0.2563330303859186,
+      0.28303484985095745
+     ],
+     "difference_raw": [
+      0.0011041112672394058,
+      0.04988335110754707
+     ],
+     "difference_adjusted": [
+      0.024837948462716714,
+      0.07089567895657395
+     ]
+    },
+    "undefined": {
+     "after_fourth_foul": 0,
+     "comparison_raw": 0,
+     "comparison_adjusted": 0,
+     "difference_raw": 0,
+     "difference_adjusted": 0
+    }
+   },
+   "Q3 minus Q4OT, adjusted": {
+    "estimate": 0.34624630876046303,
+    "interval": [
+     0.30617666007116096,
+     0.38602570054971197
+    ],
+    "undefined": 0
+   }
+  },
+  "off_court_by_the_end_of_Q3": {
+   "2": 0.7730528200537153,
+   "3": 0.8055944055944056,
+   "4": 0.8729874776386404
+  }
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "description": "Checks of the source data made before the analysis and reported in Supplement A. The scripts in this repository do not repeat them.",
+ "nba": {
+  "order_of_players_in_a_substitution": {
+   "games": 12,
+   "line_up_errors_if_the_first_player_named_leaves": 4,
+   "line_up_errors_if_the_first_player_named_enters": 1524
+  },
+  "second_version_of_the_feed": {
+   "description": "Sample of games reconstructed from playbyplayv3 as well. Agreement of playing time with the box score, and relative difference of playing time by number of fouls (playbyplayv3 relative to playbyplayv2, tolerance 0.0005).",
+   "2022-23": {"games": 47, "agreement_playbyplayv2": 0.999875, "agreement_playbyplayv3": 0.999853,
+               "relative_difference": {"0": -0.000229, "1": 0.000001, "2": 0.000011, "3": 0.000062, "4": -0.000055, "5": 0.000269}},
+   "2023-24": {"games": 48, "agreement_playbyplayv2": 0.999046, "agreement_playbyplayv3": 0.999906,
+               "relative_difference": {"0": -0.000498, "1": -0.000292, "2": -0.000004, "3": 0.000071, "4": 0.000005, "5": 0.000298}},
+   "2024-25": {"games": 47, "agreement_playbyplayv2": 0.999821, "agreement_playbyplayv3": 0.999913,
+               "relative_difference": {"0": -0.000022, "1": -0.000005, "2": -0.000923, "3": -0.000008, "4": 0.000161, "5": 0.000129},
+               "relative_difference_without_the_games_over_120_s_error": {"0": -0.000021, "1": -0.000006, "2": 0.000053, "3": -0.000015, "4": 0.000164, "5": 0.000129}}
+  }
+ },
+ "college_women": {
+  "2020-21": {
+   "games_with_both_sources": 3815,
+   "games_retained": 3754,
+   "share_of_player_games_within_one_minute": 0.9843424635591863,
+   "share_of_player_games_with_equal_fouls": 1.0,
+   "media_timeouts_per_game": 0.244
+  },
+  "2023-24": {
+   "games_with_both_sources": 5897,
+   "games_retained": 5774,
+   "share_of_player_games_within_one_minute": 0.9826865980805082,
+   "share_of_player_games_with_equal_fouls": 1.0,
+   "media_timeouts_per_game": 0.017,
+   "second_box_score_source": {
+    "player_games": 83661,
+    "share_with_equal_fouls": 0.999892
+   }
+  },
+  "median_delay_of_the_line_up_columns_in_seconds": 16
+ },
+ "euroleague": {
+  "seasons_examined": "2010-11 to 2024-25",
+  "seasons_excluded": ["2010-11", "2013-14", "2014-15", "2017-18", "2023-24"]
+ }
+}

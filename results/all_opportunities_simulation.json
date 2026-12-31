@@ -1,0 +1,160 @@
+{
+ "shared_stoppages": {
+  "replicates": 1200,
+  "converged": 1199,
+  "common": {
+   "1 foul, all": {
+    "mean_target": 0.09587527931988259,
+    "bias": -0.0006681800764619948,
+    "coverage": 0.9499582985821518
+   },
+   "2 fouls, Q1": {
+    "mean_target": 0.528689373677011,
+    "bias": 0.0007194063907653097,
+    "coverage": 0.9541284403669725
+   },
+   "2 fouls, Q1 minus 2 fouls, Q2": {
+    "mean_target": 0.09690725415564475,
+    "bias": 0.00047083395421488477,
+    "coverage": 0.950792326939116
+   },
+   "3 fouls, Q1-Q2 minus 4 fouls, Q3": {
+    "mean_target": -0.2569165553422423,
+    "bias": 0.0016555786305439335,
+    "coverage": 0.957464553794829
+   },
+   "3 fouls, Q1-Q2 minus 2 fouls, Q1": {
+    "mean_target": 0.23538632116990316,
+    "bias": -0.0008888484513633911,
+    "coverage": 0.950792326939116
+   },
+   "3 fouls, Q1-Q2 minus 5 fouls, all": {
+    "mean_target": 0.24266066610976172,
+    "bias": -0.0008055191786417395,
+    "coverage": 0.9591326105087573
+   },
+   "4 fouls, Q3 minus 4 fouls, Q4OT": {
+    "mean_target": 0.6889698600172762,
+    "bias": -0.0017178995490530434,
+    "coverage": 0.9399499582985822
+   },
+   "4 fouls, Q4OT": {
+    "mean_target": 0.33202239017188007,
+    "bias": -0.00010712114208897025,
+    "coverage": 0.9407839866555463
+   },
+   "5 fouls, all": {
+    "mean_target": 0.5214150287371523,
+    "bias": 0.0006360771180436576,
+    "coverage": 0.9491242702251876
+   },
+   "2 fouls, Q1 minus 1 foul, Q1": {
+    "mean_target": 0.43199799492860047,
+    "bias": 0.001062009413332692,
+    "coverage": 0.9549624687239366
+   },
+   "3 fouls, Q2 minus 2 fouls, Q2": {
+    "mean_target": 0.2941670860938324,
+    "bias": -0.0007370870517517084,
+    "coverage": 0.9524603836530442
+   },
+   "4 fouls, Q3 minus 3 fouls, Q3": {
+    "mean_target": 0.4285166816103013,
+    "bias": -0.0020126941354415033,
+    "coverage": 0.9532944120100083
+   }
+  },
+  "mean_coverage": 0.9510703363914373,
+  "lowest_coverage": {
+   "4 fouls, Q3 minus 4 fouls, Q4OT": 0.9399499582985822
+  }
+ },
+ "team_effects": {
+  "replicates": 200,
+  "converged": 200,
+  "common": {
+   "4 fouls, Q4OT": {
+    "mean_target": 0.010542091396734024,
+    "bias": -0.014343299730270083,
+    "coverage": 0.925
+   },
+   "Q3 minus Q4OT": {
+    "mean_target": 1.1833858407104856,
+    "bias": -0.09659930559751022,
+    "coverage": 0.37
+   }
+  },
+  "by_team": {
+   "4 fouls, Q4OT": {
+    "mean_target": 0.010542091396734024,
+    "bias": -0.004675120942151404,
+    "coverage": 0.95
+   },
+   "Q3 minus Q4OT": {
+    "mean_target": 1.1833858407104856,
+    "bias": -0.01721123891339627,
+    "coverage": 0.945
+   }
+  }
+ },
+ "player_effects": {
+  "replicates": 200,
+  "converged": 200,
+  "common": {
+   "4 fouls, Q4OT": {
+    "mean_target": 0.0,
+    "bias": -0.12728117063649294,
+    "coverage": 0.065
+   },
+   "Q3 minus Q4OT": {
+    "mean_target": 1.0826852968799805,
+    "bias": -0.048258497129948036,
+    "coverage": 0.72
+   }
+  },
+  "within_120_seconds": {
+   "Q4OT within 120 seconds": {
+    "mean_target": 0.003074684827514107,
+    "bias": 0.0008203602921323739,
+    "coverage": 0.92
+   },
+   "Q3 minus Q4OT within 120 seconds": {
+    "mean_target": 0.21854007870199382,
+    "bias": 0.0020690495570549476,
+    "coverage": 0.95
+   }
+  }
+ },
+ "team_effects_first": {
+  "replicates": 200,
+  "converged": 200,
+  "common": {
+   "4 fouls, Q4OT": {
+    "mean_target": 0.01050403278024191,
+    "bias": -0.009454992371302514,
+    "coverage": 0.91
+   },
+   "Q3 minus Q4OT": {
+    "mean_target": 1.185624528777722,
+    "bias": -0.10730219428578198,
+    "coverage": 0.325
+   }
+  }
+ },
+ "player_effects_first": {
+  "replicates": 200,
+  "converged": 200,
+  "common": {
+   "4 fouls, Q4OT": {
+    "mean_target": 0.0,
+    "bias": -0.1343973923879145,
+    "coverage": 0.02
+   },
+   "Q3 minus Q4OT": {
+    "mean_target": 1.0815118428046546,
+    "bias": -0.05073685218945098,
+    "coverage": 0.7
+   }
+  }
+ }
+}

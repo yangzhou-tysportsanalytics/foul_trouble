@@ -1,0 +1,23 @@
+{
+ "A": {
+  "replicates": 100,
+  "reference_contrast": 0.0,
+  "reference_retained": 0.98,
+  "standard_error": 0.014000000000000005,
+  "zero_rejected": 0.02
+ },
+ "B": {
+  "replicates": 100,
+  "reference_contrast": 0.022082706588411966,
+  "reference_retained": 0.99,
+  "standard_error": 0.009949874371066205,
+  "zero_rejected": 0.02
+ },
+ "C": {
+  "replicates": 100,
+  "reference_contrast": 0.022082706588411966,
+  "reference_retained": 0.99,
+  "standard_error": 0.009949874371066205,
+  "zero_rejected": 0.03
+ }
+}

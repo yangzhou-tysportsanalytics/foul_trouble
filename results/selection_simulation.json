@@ -1,0 +1,46 @@
+{
+ "no variation": {
+  "statistic": {
+   "mean_error": -0.0007006320101844468,
+   "standard_error": 0.0006891758522770261,
+   "share_of_lower_limits_above_truth": 0.025
+  },
+  "statistic_q": {
+   "mean_error": -0.0005727909564510693,
+   "standard_error": 0.0005866223272479687,
+   "share_of_lower_limits_above_truth": 0.025
+  }
+ },
+ "cells": {
+  "statistic": {
+   "mean_error": 0.0008525825872752412,
+   "standard_error": 0.0007731343639310799
+  },
+  "statistic_q": {
+   "mean_error": 0.0007616854894450634,
+   "standard_error": 0.0006798690450565498
+  }
+ },
+ "cells and players": {
+  "statistic": {
+   "mean_error": -0.002302364301132302,
+   "standard_error": 0.0007428281989968691,
+   "share_of_lower_limits_above_truth": 0.02
+  },
+  "statistic_q": {
+   "mean_error": -0.010097610456965347,
+   "standard_error": 0.0006477808302178449,
+   "share_of_lower_limits_above_truth": 0.0
+  }
+ },
+ "cells, players and games": {
+  "statistic": {
+   "mean_error": -0.04055949649316219,
+   "standard_error": 0.0006908950008026346
+  },
+  "statistic_q": {
+   "mean_error": -0.04570355520333675,
+   "standard_error": 0.000609740415450852
+  }
+ }
+}

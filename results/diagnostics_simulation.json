@@ -1,0 +1,296 @@
+{
+ "drift bound": {
+  "Q3": {
+   "equal and constant": {
+    "largest_population_log_ratio": 0.0,
+    "replicates": 2000,
+    "above_zero": 0.0555,
+    "above_largest": 0.0555,
+    "above_0_05": 0.0035,
+    "above_0_10": 0.0005
+   },
+   "heterogeneous and constant": {
+    "largest_population_log_ratio": 0.0,
+    "replicates": 500,
+    "above_zero": 0.012,
+    "above_largest": 0.012,
+    "above_0_05": 0.0,
+    "above_0_10": 0.0
+   },
+   "third-foul log increase 0.05": {
+    "largest_population_log_ratio": 0.019999999999998224,
+    "replicates": 500,
+    "above_zero": 0.036,
+    "above_largest": 0.014,
+    "above_0_05": 0.002,
+    "above_0_10": 0.0
+   },
+   "third-foul log increase 0.10": {
+    "largest_population_log_ratio": 0.07000000000000067,
+    "replicates": 500,
+    "above_zero": 0.118,
+    "above_largest": 0.006,
+    "above_0_05": 0.018,
+    "above_0_10": 0.0
+   },
+   "third-foul log increase 0.20": {
+    "largest_population_log_ratio": 0.1699999999999992,
+    "replicates": 500,
+    "above_zero": 0.704,
+    "above_largest": 0.006,
+    "above_0_05": 0.35,
+    "above_0_10": 0.134
+   },
+   "third-foul log increase 0.35": {
+    "largest_population_log_ratio": 0.32000000000000006,
+    "replicates": 500,
+    "above_zero": 0.996,
+    "above_largest": 0.008,
+    "above_0_05": 0.982,
+    "above_0_10": 0.94
+   },
+   "third-foul log increase 0.20 from opportunity 3": {
+    "largest_population_log_ratio": 0.16949157799408038,
+    "replicates": 500,
+    "above_zero": 0.622,
+    "above_largest": 0.016,
+    "above_0_05": 0.32,
+    "above_0_10": 0.084
+   },
+   "fourth-foul log increase 0.20": {
+    "largest_population_log_ratio": 0.0,
+    "replicates": 500,
+    "above_zero": 0.01,
+    "above_largest": 0.01,
+    "above_0_05": 0.0,
+    "above_0_10": 0.0
+   },
+   "log increase 0.20 in both groups": {
+    "largest_population_log_ratio": 0.1699999999999992,
+    "replicates": 500,
+    "above_zero": 0.708,
+    "above_largest": 0.01,
+    "above_0_05": 0.36,
+    "above_0_10": 0.116
+   },
+   "calibrated to observed rises": {
+    "largest_population_log_ratio": 0.3000000000000004,
+    "replicates": 500,
+    "above_zero": 1.0,
+    "above_largest": 0.008,
+    "above_0_05": 0.99,
+    "above_0_10": 0.886
+   },
+   "multiplied by 1.5 at a further foul": {
+    "largest_population_log_ratio": 0.0,
+    "replicates": 500,
+    "above_zero": 0.02,
+    "above_largest": 0.02,
+    "above_0_05": 0.002,
+    "above_0_10": 0.0
+   },
+   "multiplied by 1.5 at a further foul, follow-up ends there": {
+    "largest_population_log_ratio": 0.0
+   },
+   "multiplied by 3 at a further foul": {
+    "largest_population_log_ratio": 0.07014694860462146,
+    "replicates": 500,
+    "above_zero": 0.158,
+    "above_largest": 0.004,
+    "above_0_05": 0.012,
+    "above_0_10": 0.0
+   },
+   "multiplied by 3 at a further foul, follow-up ends there": {
+    "largest_population_log_ratio": 0.0
+   },
+   "multiplied by 6 at a further foul": {
+    "largest_population_log_ratio": 0.20375150317580937,
+    "replicates": 500,
+    "above_zero": 0.898,
+    "above_largest": 0.008,
+    "above_0_05": 0.6,
+    "above_0_10": 0.284
+   },
+   "multiplied by 6 at a further foul, follow-up ends there": {
+    "largest_population_log_ratio": 0.0
+   }
+  },
+  "Q4OT": {
+   "equal and constant": {
+    "largest_population_log_ratio": 0.0,
+    "replicates": 2000,
+    "above_zero": 0.0535,
+    "above_largest": 0.0535,
+    "above_0_05": 0.0065,
+    "above_0_10": 0.0005
+   },
+   "heterogeneous and constant": {
+    "largest_population_log_ratio": 0.0,
+    "replicates": 500,
+    "above_zero": 0.014,
+    "above_largest": 0.014,
+    "above_0_05": 0.002,
+    "above_0_10": 0.0
+   },
+   "third-foul log increase 0.05": {
+    "largest_population_log_ratio": 0.019999999999998224,
+    "replicates": 500,
+    "above_zero": 0.04,
+    "above_largest": 0.018,
+    "above_0_05": 0.004,
+    "above_0_10": 0.0
+   },
+   "third-foul log increase 0.10": {
+    "largest_population_log_ratio": 0.07000000000000067,
+    "replicates": 500,
+    "above_zero": 0.132,
+    "above_largest": 0.018,
+    "above_0_05": 0.034,
+    "above_0_10": 0.006
+   },
+   "third-foul log increase 0.20": {
+    "largest_population_log_ratio": 0.1699999999999992,
+    "replicates": 500,
+    "above_zero": 0.76,
+    "above_largest": 0.014,
+    "above_0_05": 0.432,
+    "above_0_10": 0.15
+   },
+   "third-foul log increase 0.35": {
+    "largest_population_log_ratio": 0.32000000000000006,
+    "replicates": 500,
+    "above_zero": 1.0,
+    "above_largest": 0.004,
+    "above_0_05": 0.996,
+    "above_0_10": 0.966
+   },
+   "third-foul log increase 0.20 from opportunity 3": {
+    "largest_population_log_ratio": 0.16949157799408038,
+    "replicates": 500,
+    "above_zero": 0.714,
+    "above_largest": 0.012,
+    "above_0_05": 0.362,
+    "above_0_10": 0.094
+   },
+   "fourth-foul log increase 0.20": {
+    "largest_population_log_ratio": 0.17000000000000012,
+    "replicates": 500,
+    "above_zero": 0.598,
+    "above_largest": 0.008,
+    "above_0_05": 0.282,
+    "above_0_10": 0.106
+   },
+   "log increase 0.20 in both groups": {
+    "largest_population_log_ratio": 0.17000000000000012,
+    "replicates": 500,
+    "above_zero": 0.906,
+    "above_largest": 0.018,
+    "above_0_05": 0.59,
+    "above_0_10": 0.228
+   },
+   "calibrated to observed rises": {
+    "largest_population_log_ratio": 0.4299999999999995,
+    "replicates": 500,
+    "above_zero": 1.0,
+    "above_largest": 0.004,
+    "above_0_05": 1.0,
+    "above_0_10": 0.998
+   },
+   "multiplied by 1.5 at a further foul": {
+    "largest_population_log_ratio": 0.0,
+    "replicates": 500,
+    "above_zero": 0.064,
+    "above_largest": 0.064,
+    "above_0_05": 0.002,
+    "above_0_10": 0.0
+   },
+   "multiplied by 1.5 at a further foul, follow-up ends there": {
+    "largest_population_log_ratio": 0.0
+   },
+   "multiplied by 3 at a further foul": {
+    "largest_population_log_ratio": 0.07795714150450837,
+    "replicates": 500,
+    "above_zero": 0.336,
+    "above_largest": 0.02,
+    "above_0_05": 0.06,
+    "above_0_10": 0.008
+   },
+   "multiplied by 3 at a further foul, follow-up ends there": {
+    "largest_population_log_ratio": 0.0
+   },
+   "multiplied by 6 at a further foul": {
+    "largest_population_log_ratio": 0.22075634848562792,
+    "replicates": 500,
+    "above_zero": 0.986,
+    "above_largest": 0.012,
+    "above_0_05": 0.88,
+    "above_0_10": 0.562
+   },
+   "multiplied by 6 at a further foul, follow-up ends there": {
+    "largest_population_log_ratio": 0.0
+   }
+  }
+ },
+ "one season": {
+  "Q3": {
+   "equal and constant": {
+    "replicates": 500,
+    "B_above_zero": 0.024,
+    "V_below_zero": 0.022,
+    "G4_below_zero": 0.02,
+    "mean_G4": -0.00031463095077156173
+   },
+   "heterogeneous and constant": {
+    "replicates": 500,
+    "B_above_zero": 0.002,
+    "V_below_zero": 0.008,
+    "G4_below_zero": 1.0,
+    "mean_G4": -0.15216748675898809
+   },
+   "comparison log increase 0.10": {
+    "replicates": 500,
+    "B_above_zero": 0.146,
+    "V_below_zero": 0.238,
+    "G4_below_zero": 1.0,
+    "mean_G4": -0.1583206575916235
+   },
+   "heterogeneous, informative censoring": {
+    "replicates": 500,
+    "B_above_zero": 0.0,
+    "V_below_zero": 0.0,
+    "G4_below_zero": 1.0,
+    "mean_G4": -0.15070510220724184
+   }
+  },
+  "Q4OT": {
+   "equal and constant": {
+    "replicates": 500,
+    "B_above_zero": 0.024,
+    "V_below_zero": 0.018,
+    "G4_below_zero": 0.012,
+    "mean_G4": 1.2696564367772916e-05
+   },
+   "heterogeneous and constant": {
+    "replicates": 500,
+    "B_above_zero": 0.0,
+    "V_below_zero": 0.01,
+    "G4_below_zero": 0.018,
+    "mean_G4": 0.00021558436724236055
+   },
+   "comparison log increase 0.10": {
+    "replicates": 500,
+    "B_above_zero": 0.15,
+    "V_below_zero": 0.234,
+    "G4_below_zero": 0.204,
+    "mean_G4": -0.006731813566526638
+   },
+   "heterogeneous, informative censoring": {
+    "replicates": 500,
+    "B_above_zero": 0.0,
+    "V_below_zero": 0.0,
+    "G4_below_zero": 0.02,
+    "mean_G4": 0.00019573205231643038
+   }
+  }
+ }
+}

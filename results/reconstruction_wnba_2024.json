@@ -1,0 +1,27 @@
+{
+ "games": 240,
+ "agreement_with_box_score_minutes": 0.999643314504715,
+ "total_error_seconds": 2065.0,
+ "games_with_total_error_over_120_seconds": {
+  "1022400028": 428.0,
+  "1022400085": 351.0,
+  "1022400168": 242.0,
+  "1022400240": 254.0
+ },
+ "overtime_games": 8,
+ "opportunity_records": 115899,
+ "clock times with a foul and a substitution": 3236,
+ "foul listed first": 3224,
+ "games whose order would change if sorted by event number": 232,
+ "fouls that differ from the box score": 0,
+ "share_of_records_of_players_who_could_not_be_replaced": 0.0165402635052934,
+ "substitutions_by_opportunity_type": {
+  "free throw": 0.3480320288710951,
+  "foul": 0.23514153603247998,
+  "timeout": 0.19375211458215857,
+  "turnover": 0.08300439833088982,
+  "missed shot or rebound": 0.07962106687718506,
+  "substitution only": 0.04973497236945979,
+  "other stoppage": 0.010713882936731702
+ }
+}
